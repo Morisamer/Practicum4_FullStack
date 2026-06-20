@@ -1,0 +1,5842 @@
+author_id,name
+1,Suzanne Collins
+2,J.K. Rowling
+3,Mary GrandPré
+4,Stephenie Meyer
+5,Harper Lee
+6,F. Scott Fitzgerald
+7,John Green
+8,J.R.R. Tolkien
+9,J.D. Salinger
+10,Dan Brown
+11,Jane Austen
+12,Khaled Hosseini
+13,Veronica Roth
+14,George Orwell
+15,Erich Fromm
+16,Celâl Üster
+17,Anne Frank
+18,Eleanor Roosevelt
+19,B.M. Mooyaart-Doubleday
+20,Stieg Larsson
+21,Reg Keeland
+22,Rufus Beck
+23,Alice Sebold
+24,William Golding
+25,William Shakespeare
+26,Robert           Jackson
+27,Gillian Flynn
+28,Kathryn Stockett
+29,John Steinbeck
+30,Arthur Golden
+31,E.L. James
+32,Paulo Coelho
+33,Alan R. Clarke
+34,Lois Lowry
+35,C.S. Lewis
+36,Audrey Niffenegger
+37,George R.R. Martin
+38,Elizabeth Gilbert
+39,Rick Riordan
+40,Louisa May Alcott
+41,Charlotte Brontë
+42,Michael Mason
+43,Nicholas Sparks
+44,Yann Martel
+45,Sara Gruen
+46,Markus Zusak
+47,Ray Bradbury
+48,Shel Silverstein
+49,Cassandra Clare
+50,Christopher Paolini
+51,Douglas Adams
+52,Aldous Huxley
+53,Sue Monk Kidd
+54,Mark Twain
+55,John Seelye
+56,Guy Cardwell
+57,E.B. White
+58,Garth Williams
+59,Rosemary Wells
+60,Mark Haddon
+61,Paula Hawkins
+62,Philip Pullman
+63,Emily Brontë
+64,Richard J. Dunn
+65,Jodi Picoult
+66,Kurt Vonnegut Jr.
+67,Margaret Mitchell
+68,Stephen Chbosky
+69,Orson Scott Card
+70,Mary Wollstonecraft Shelley
+71,Percy Bysshe Shelley
+72,Maurice Hindle
+73,Stephen King
+74,Helen Fielding
+75,Tony Tanner
+76,Ros Ballaster
+77,Louis Sachar
+78,Lauren Weisberger
+79,Homer
+80,Robert Fagles
+81,E.V. Rieu
+82,Frédéric Mugler
+83,Bernard Knox
+84,Antoine de Saint-Exupéry
+85,Richard Howard
+86,Dom Marcos Barbosa
+87,Melina Karakosta
+88,Jeannette Walls
+89,Jon Krakauer
+90,Charles Dickens
+91,Richard Maxwell
+92,Hablot Knight Browne
+93,Michael Crichton
+94,John Grisham
+95,Elie Wiesel
+96,Marion Wiesel
+97,William Goldman
+98,S.E. Hinton
+99,James Dashner
+100,Steven D. Levitt
+101,Stephen J. Dubner
+102,Frances Hodgson Burnett
+103,Gabriel García Márquez
+104,Gregory Rabassa
+105,Oscar Wilde
+106,Jeffrey Eugenides
+107,Bram Stoker
+108,Nina Auerbach
+109,David J. Skal
+110,Barbara Kingsolver
+111,David Sedaris
+112,Maurice Sendak
+113,Alexandre Dumas
+114,Robin Buss
+115,Cormac McCarthy
+116,Tina Fey
+117,Sophie Kinsella
+118,Victor Hugo
+119,Lee Fahnestock
+120,Norman MacAfee
+121,Kim Edwards
+122,Jojo Moyes
+123,Joseph Heller
+124,Mitch Albom
+125,Saulius Dagys
+126,Madeleine L'Engle
+127,Amy Tan
+128,Margaret Atwood
+129,Ann Brashares
+130,Vladimir Nabokov
+131,Craig Raine
+132,Gregory Maguire
+133,Douglas Smith
+134,Emma Donoghue
+135,Richard Andrews
+136,Rex Gibson
+137,Frank Herbert
+138,Malcolm Gladwell
+139,Walter Isaacson
+140,Ken Kesey
+141,Ernest Hemingway
+142,L.M. Montgomery
+143,Rebecca Wells
+144,Diana Gabaldon
+145,Nathaniel Hawthorne
+146,Thomas E. Connolly
+147,Nina Baym
+148,Ransom Riggs
+149,Andy Weir
+150,Ken Follett
+151,Anthony Doerr
+152,Laura Hillenbrand
+153,Donna Tartt
+154,Jay Asher
+155,Tracy Chevalier
+156,Gayle Forman
+157,Anita Diamant
+158,Emily Giffin
+159,Dr. Seuss
+160,לאה נאור
+161,Roald Dahl
+162,Quentin Blake
+163,Albert Camus
+164,Matthew    Ward
+165,Rainbow Rowell
+166,Ally Condie
+167,Neil Gaiman
+168,Bernie Wrightson
+169,Fiona Stafford
+170,Leo Tolstoy
+171,Louise Maude
+172,Leo Tolstoj
+173,Aylmer Maude
+174,Anthony Burgess
+175,William Paul Young
+176,Fyodor Dostoyevsky
+177,David McDuff
+178,Sylvia Plath
+179,Frank McCourt
+180,Hermann Hesse
+181,Hilda Rosner
+182,Truman Capote
+183,Kami Garcia
+184,Margaret Stohl
+185,Erin Morgenstern
+186,Philippa Gregory
+187,Scott Westerfeld
+188,Cheryl Strayed
+189,Alan Moore
+190,Dave Gibbons
+191,John Higgins
+192,Patrick Rothfuss
+193,Herman Melville
+194,Andrew Delbanco
+195,Tom Quirk
+196,Mary Ann Shaffer
+197,Annie Barrows
+198,Chuck Palahniuk
+199,Charlaine Harris
+200,Alice Walker
+201,John Grogan
+202,Agatha Christie
+203,Becca Fitzpatrick
+204,Jamie McGuire
+205,Anne Rice
+206,Kiera Cass
+207,Janet Evanovich
+208,Rebecca Skloot
+209,Thomas Harris
+210,Richelle Mead
+211,Ian McEwan
+212,Franz Kafka
+213,Stanley Corngold
+214,Ernest Cline
+215,Garth Stein
+216,Erik Larson
+217,Tony Goldwyn
+218,Sylvia Day
+219,Pauline Baynes
+220,Mark Cotta Vaz
+221,Dave Pelzer
+222,Robert Ludlum
+223,Eoin Colfer
+224,Lauren Kate
+225,Emma McLaughlin
+226,Nicola Kraus
+227,Lewis Carroll
+228,John Tenniel
+229,Martin Gardner
+230,James Kinsley
+231,Deidre Shauna Lynch
+232,Tatiana de Rosnay
+233,Edith Grossman
+234,Laurie Halse Anderson
+235,Liane Moriarty
+236,Augusten Burroughs
+237,Max Brooks
+238,James Patterson
+239,Katherine Paterson
+240,P.C. Cast
+241,Kristin Cast
+242,Stephen R. Covey
+243,Barbara A. Mowat
+244,Paul Werstine
+245,Catherine Belsey
+246,Jonathan Safran Foer
+247,R.J. Palacio
+248,Marissa Meyer
+249,Robert Galbraith
+250,Maggie Stiefvater
+251,Ayn Rand
+252,Leonard Peikoff
+253,Greg Mortenson
+254,David Oliver Relin
+255,Jane Carruth
+256,Rene Cloke
+257,Carlos Ruiz Zafón
+258,Lucia Graves
+259,Dale Carnegie
+260,Frances Mayes
+261,Gail Carson Levine
+262,Betty  Smith
+263,Kristin Hannah
+264,Kazuo Ishiguro
+265,Cecelia Ahern
+266,Daphne du Maurier
+267,Sally Beauman
+268,Daniel Keyes
+269,Laura Esquivel
+270,Thomas  Christensen
+271,Carol Christensen
+272,Lisa See
+273,Mario Puzo
+274,Robert Thompson
+275,Peter Bart
+276,Isaac Asimov
+277,John Tiffany
+278,Jack Thorne
+279,Lauren Oliver
+280,Terry Pratchett
+281,Jack Kerouac
+282,Graeme Simsion
+283,Tom Clancy
+284,Richard Adams
+285,Mindy Kaling
+286,Abraham Verghese
+287,Robert Louis Stevenson
+288,Eric Carle
+289,H.G. Wells
+290,Greg Bear
+291,Carlo Pagetti
+292,Todd Burpo
+293,Lynn Vincent
+294,John Boyne
+295,Joseph Conrad
+296,Rhonda Byrne
+297,Wally Lamb
+298,Jennifer Weiner
+299,Colleen McCullough
+300,Dave McKean
+301,M.L. Stedman
+302,Cornelia Funke
+303,Anthea Bell
+304,Spencer Johnson
+305,Kenneth H. Blanchard
+306,Bill Bryson
+307,Maya Angelou
+308,Christina Baker Kline
+309,Maria Semple
+310,Wilson Rawls
+311,Milan Kundera
+312,Michael Henry Heim
+313,John Irving
+314,Janet Fitch
+315,Marie Lu
+316,Randy Pausch
+317,Jeffrey Zaslow
+318,Robert Jordan
+319,Lisa Genova
+320,David Nicholls
+321,Margaret Wise Brown
+322,Clement Hurd
+323,Pittacus Lore
+324,L. Frank Baum
+325,W.W. Denslow
+326,E. Lockhart
+327,Hunter S. Thompson
+328,Ralph Steadman
+329,Amy Poehler
+330,Toni Morrison
+331,Kristin Cashore
+332,Lemony Snicket
+333,Brett Helquist
+334,Erich Maria Remarque
+335,A.W. Wheen
+336,Philip K. Dick
+337,Roger Zelazny
+338,George Cruikshank
+339,Philip Horne
+340,Stephanie Perkins
+341,David   Lloyd
+342,David McCullough
+343,Dean Koontz
+344,Jerry Spinelli
+345,Robert A. Heinlein
+346,Jack London
+347,Jhumpa Lahiri
+348,Deborah Harkness
+349,Haruki Murakami
+350,Jay Rubin
+351,Billie Letts
+352,David Levithan
+353,James Frey
+354,Susan Cain
+355,Scott O'Dell
+356,Arthur Miller
+357,Christopher Bigsby
+358,Gary Paulsen
+359,Brandon Sanderson
+360,Mervyn Peake
+361,Dan Chaon
+362,Jeff Kinney
+363,Sarah J. Maas
+364,Jamie Ford
+365,Patrick Süskind
+366,John E. Woods
+367,Eric Schlosser
+368,William Gibson
+369,Edgar Allan Poe
+370,Sun Tzu
+371,Thomas Cleary
+372,William Landay
+373,Betty Edwards
+374,Ann Patchett
+375,Jared Diamond
+376,Fannie Flagg
+377,Chinua Achebe
+378,Gary Chapman
+379,Chris Cleave
+380,Alyson Noel
+381,Diane Setterfield
+382,Paula McLain
+383,Umberto Eco
+384,William Weaver
+385,Seán Barrett
+386,Beatrice Sparks
+387,Anonymous
+388,John Kennedy Toole
+389,Walker Percy
+390,Philip Gabriel
+391,J.R. Ward
+392,Arundhati Roy
+393,Stephen Hawking
+394,Cao Chi
+395,Phạm Văn Thiều
+396,Neal Stephenson
+397,Sarah Dessen
+398,A.A. Milne
+399,Ernest H. Shepard
+400,S.J. Watson
+401,Arthur Conan Doyle
+402,Rick Warren
+403,Jim Butcher
+404,Alfred MacAdam
+405,Rick Yancey
+406,Charles Frazier
+407,Laura Joffe Numeroff
+408,Felicia Bond
+409,Tennessee Williams
+410,Elizabeth Kostova
+411,Emily St. John Mandel
+412,Fredrik Backman
+413,Henning Koch
+414,Pearl S. Buck
+415,John Berger
+416,Chuck Dixon
+417,David Wenzel
+418,Sean Deming
+419,Junot Díaz
+420,Zora Neale Hurston
+421,Newt Scamander
+422,Albus Dumbledore
+423,Malala Yousafzai
+424,Christina Lamb
+425,Kathryn Sutherland
+426,Claire Lamont
+427,Viktor E. Frankl
+428,Tana French
+429,Richard Dawkins
+430,Lee Child
+431,Daniel Defoe
+432,Gerald McCann
+433,Virginia Woolf
+434,Niccolò Machiavelli
+435,Adolph Caso
+436,Rufus Goodwin
+437,Benjamin Martinez
+438,Terry Goodkind
+439,Kathleen Grissom
+440,Richard Pevear
+441,Larissa Volokhonsky
+442,Jeanne DuPrau
+443,Kahlil Gibran
+444,Art Spiegelman
+445,Dave Eggers
+446,Jean M. Auel
+447,Anna Sewell
+448,Henry Gifford
+449,Bret Easton Ellis
+450,Meg Cabot
+451,Alexander McCall Smith
+452,Robert Kirkman
+453,Tony Moore
+454,Arthur C. Clarke
+455,Francine Rivers
+456,Tim LaHaye
+457,Jerry B. Jenkins
+458,Barbara Ehrenreich
+459,Patricia Cornwell
+460,Corrie ten Boom
+461,John Sherrill
+462,Elizabeth Sherrill
+463,Pat Conroy
+464,Michael Chabon
+465,Simone Elkeles
+466,J.M. Barrie
+467,Michael Hague
+468,Michael Connelly
+469,David Mitchell
+470,Tim O'Brien
+471,Banksy
+472,Jeff Lindsay
+473,Jonathan Swift
+474,Robert DeMaria Jr.
+475,Gail Kern Paster
+476,Robert          Jackson
+477,Unknown
+478,Seamus Heaney
+479,Frank Miller
+480,David Mazzucchelli
+481,Richmond Lewis
+482,Dennis O'Neil
+483,Laini Taylor
+484,Victoria Aveyard
+485,Charles Duhigg
+486,John Berendt
+487,Colleen Hoover
+488,Nancy Bond
+489,Laura Ingalls Wilder
+490,Margery Williams Bianco
+491,William   Nicholson
+492,Robert M. Pirsig
+493,Sara Shepard
+494,Don Freeman
+495,Michael Pollan
+496,Kate Atkinson
+497,Kenneth Branagh
+498,Thomas Hardy
+499,Tim Dolin
+500,Margaret R. Higonnet
+501,Gustave Flaubert
+502,Margaret Mauldon
+503,Malcolm Bowie
+504,Mark Overstall
+505,Norton Juster
+506,Jules Feiffer
+507,Ned Vizzini
+508,Vanessa Diffenbaugh
+509,Klaus Janson
+510,Lynn Varley
+511,Nick Hornby
+512,John Gray
+513,Anthony Bourdain
+514,Voltaire
+515,Natalie Babbitt
+516,Marie Milpois
+517,P.D. Eastman
+518,E.H. Gombrich
+519,Robert T. Kiyosaki
+520,Lev Grossman
+521,Tsugumi Ohba
+522,Takeshi Obata
+523,Libba Bray
+524,Tammara Webber
+525,Jeremy Tambling
+526,Sherman Alexie
+527,Ellen Forney
+528,Mikhail Bulgakov
+529,Katherine Tiernan O'Connor
+530,Diana Burgin
+531,Ellendea Proffer
+532,Ursula K. Le Guin
+533,Kate DiCamillo
+534,Chris Sheban
+535,John Knowles
+536,Miguel de Cervantes Saavedra
+537,Roberto González Echevarría
+538,John Rutherford
+539,Robin Hobb
+540,Beatrix Potter
+541,Susanna Kaysen
+542,Chelsea Handler
+543,Richard Bach
+544,Russell Munson
+545,Robert Munsch
+546,Sheila McGraw
+547,Daniel James Brown
+548,Christopher Tolkien
+549,Ted Nasmith
+550,Kate Morton
+551,Edwin Muir
+552,Willa Muir
+553,Max Brod
+554,Piper Kerman
+555,Anne Perry
+556,Daniel Kahneman
+557,Marion Zimmer Bradley
+558,Judy Blume
+559,Chris Bohjalian
+560,Chris Van Allsburg
+561,Jon Scieszka
+562,Lane Smith
+563,Margaret Jull Costa
+564,Sheryl Sandberg
+565,Nell Scovell
+566,Tahereh Mafi
+567,Jostein Gaarder
+568,Paulette Møller
+569,Jennifer Egan
+570,Johanna Spyri
+571,Angelo  Rinaldi
+572,Beverly Cleary
+573,Alex Flinn
+574,Geoffrey Chaucer
+575,Nevill Coghill
+576,Harriet Beecher Stowe
+577,Gaston Leroux
+578,Alexander Teixeira de Mattos
+579,José Saramago
+580,Giovanni Pontiero
+581,Jonathan Franzen
+582,Ally Carter
+583,Aravind Adiga
+584,Barack Obama
+585,Judith Viorst
+586,Ray Cruz
+587,Howard Zinn
+588,Justin Cronin
+589,Celeste Ng
+590,Isabel Allende
+591,Magda Bogin
+592,Ροζίτα Σώκου
+593,Chimamanda Ngozi Adichie
+594,Christopher McDougall
+595,Gabrielle Zevin
+596,Ludwig Bemelmans
+597,Napoleon Hill
+598,Susanna Clarke
+599,Michael  Grant
+600,Jess Walter
+601,Matthew Quick
+602,Jules Verne
+603,Anthony Bonner
+604,Maureen Howard
+605,Jonas Jonasson
+606,Rod Bradbury
+607,Richard Bachman
+608,Michael Glencross
+609,Brian W. Aldiss
+610,Sharon Creech
+611,Julie Powell
+612,Neal Shusterman
+613,Kate Egan
+614,William Faulkner
+615,Eckhart Tolle
+616,Tite Kubo
+617,Allie Brosh
+618,Gregory David Roberts
+619,Ned Dameron
+620,Jeffery Deaver
+621,Bernhard Schlink
+622,Carol Brown Janeway
+623,Bill Martin Jr.
+624,Dan Simmons
+625,William Peter Blatty
+626,David Guterson
+627,Alex Haley
+628,Brian Bolland
+629,Tim Sale
+630,Ralph Ellison
+631,Ishmael Beah
+632,Robert C. O'Brien
+633,Melissa Bank
+634,Hugh Howey
+635,Christopher Moore
+636,Jenny  Lawson
+637,Scott Lynch
+638,Garth Nix
+639,Jennifer L. Armentrout
+640,Bryan Lee O'Malley
+641,Julie Kagawa
+642,Larry McMurtry
+643,Mary Roach
+644,Thomas Keneally
+645,Malcolm X
+646,Sam Kieth
+647,Mike Dringenberg
+648,Malcolm Jones III
+649,Todd Klein
+650,Karen  Berger
+651,Dennis Lehane
+652,Roma Gill
+653,Plato
+654,Desmond Lee
+655,Patti Smith
+656,Phaidon Press
+657,Jane Green
+658,Walter J. Cobb
+659,Rohinton Mistry
+660,Bill Watterson
+661,G.B. Trudeau
+662,Kate Chopin
+663,Justin Halpern
+664,Irvine Welsh
+665,Eric Lindor Fall
+666,Miguel Ruiz
+667,Jacob Grimm
+668,Wilhelm Grimm
+669,Josef Scharl
+670,Padraic Colum
+671,Joseph Campbell
+672,Margaret Raine Hunt
+673,James Stern
+674,E.L. Konigsburg
+675,Samantha Young
+676,Francis Chan
+677,Danae Yankoski
+678,Chris Tomlin
+679,Helen Keller
+680,Jonathan Tropper
+681,Seth Grahame-Smith
+682,Natsuki Takaya
+683,Alethea Nibley
+684,Athena Nibley
+685,Brian Selznick
+686,Christopher Hitchens
+687,Bisco Hatori
+688,Mary Kubica
+689,Abbi Glines
+690,Hilary Mantel
+691,Diana Wynne Jones
+692,William Olivier Desmond
+693,Henry David Thoreau
+694,Julian Barnes
+695,Sue Grafton
+696,Sophocles
+697,J.E. Thomas
+698,Kenneth Grahame
+699,Gillian Avery
+700,Jenny Han
+701,Marjane Satrapi
+702,Mattias Ripa
+703,E.M. Forster
+704,Kody Keplinger
+705,J.D. Robb
+706,Masashi Kishimoto
+707,Katy Bridges
+708,Rachel Joyce
+709,James Clavell
+710,John Archambault
+711,Lois Ehlert
+712,Raina Telgemeier
+713,Jacquelyn Mitchard
+714,Louise Rennison
+715,Robin Sloan
+716,V.C. Andrews
+717,Paul Kalanithi
+718,Ellen Raskin
+719,Pierce Brown
+720,Brent Weeks
+721,Sam McBratney
+722,Anita Jeram
+723,John D. MacDonald
+724,Peter Benchley
+725,Nicole Krauss
+726,Astrid Lindgren
+727,Lauren Child
+728,Florence Lamborn
+729,Nancy Seligsohn
+730,Muriel Barbery
+731,Alison Anderson
+732,Doris Kearns Goodwin
+733,Suzanne Toren
+734,Stuart Gilbert
+735,Susannah Cahalan
+736,Melissa Marr
+737,H.A. Rey
+738,Michael Ende
+739,Ralph Manheim
+740,Roswitha Quadflieg
+741,Sylvia Nasar
+742,Upton Sinclair
+743,Earl Lee
+744,Kathleen DeGrave
+745,Kelley Armstrong
+746,Oliver Sacks
+747,Andre Dubus III
+748,M.R. Carey
+749,Crockett Johnson
+750,Hiromu Arakawa
+751,Akira Watanabe
+752,Joan Didion
+753,Lionel Shriver
+754,Edith Wharton
+755,Geraldine Brooks
+756,Sylvain Reynard
+757,Judi Barrett
+758,Ron Barrett
+759,Helen Simonson
+760,Nora Roberts
+761,John Scalzi
+762,Irma S. Rombauer
+763,Marion Rombauer Becker
+764,Ethan Becker
+765,Joe Haldeman
+766,Bettina Blanch Tyroller
+767,Azar Nafisi
+768,Joe Abercrombie
+769,Annie Proulx
+770,Marie Kondō
+771,Cathy Hirano
+772,Jennifer Niven
+773,فرانک معنوی
+774,Kathy Reichs
+775,Michael Scott
+776,Margaret Sayers Peden
+777,Jessica Knoll
+778,Ellen Hopkins
+779,Richard Matheson
+780,Elizabeth Strout
+781,Lena Dunham
+782,Joana Avillez
+783,James C. Collins
+784,Samuel Beckett
+785,J.A. Redmerski
+786,Kimberly McCreight
+787,Michael Cunningham
+788,Alice Clayton
+789,Susan Ee
+790,Richard Russo
+791,Jandy Nelson
+792,Catherine Hardwicke
+793,Richard Feynman
+794,James Joyce
+795,Seamus Deane
+796,George Eliot
+797,Michel Faber
+798,S.C. Stephens
+799,Scott Turow
+800,Stacy Schiff
+801,Thomas L. Friedman
+802,Marcus Pfister
+803,J. Alison James
+804,Gretchen Rubin
+805,Vincent Bugliosi
+806,Curt Gentry
+807,Robert Kapilow
+808,Dante Alighieri
+809,Anthony M. Esolen
+810,Patricia Briggs
+811,Melissa de la Cruz
+812,Caleb Carr
+813,Ta-Nehisi Coates
+814,John Milton
+815,John      Leonard
+816,Michael   Lewis
+817,Patrick Ness
+818,Jim Kay
+819,Siobhan Dowd
+820,Frederick Forsyth
+821,Jason Fried
+822,David Heinemeier Hansson
+823,Ilyana Kadushin
+824,Matt Walters
+825,Carol Rifka Brunt
+826,James Herriot
+827,Michelle Hodkin
+828,Emmuska Orczy
+829,Jon Stone
+830,Michael J. Smollin
+831,Leigh Bardugo
+832,Herman Koch
+833,Sam Garrett
+834,Carl Sagan
+835,Zadie Smith
+836,Chris Kyle
+837,Scott McEwen
+838,Jim DeFelice
+839,Meg Wolitzer
+840,Better Homes and Gardens
+841,Basil Creighton
+842,Tess Gerritsen
+843,Timothy Basil Ering
+844,Steven L. Hopp
+845,Camille Kingsolver
+846,Richard A. Houser
+847,Alan Bradley
+848,Donald Miller
+849,Brian K. Vaughan
+850,Fiona Staples
+851,Chad Harbach
+852,Brandon Mull
+853,Mildred D. Taylor
+854,Constance Garnett
+855,Alan Myers
+856,Joseph Frank
+857,Anna Brailovsky
+858,Aziz Ansari
+859,Eric Klinenberg
+860,Katherine Applegate
+861,Patricia Castelao
+862,Sebastian Junger
+863,Jim Fergus
+864,Darrel Anderson
+865,Salman Rushdie
+866,Margaret Peterson Haddix
+867,Elizabeth George Speare
+868,Wilkie Collins
+869,Matthew Sweet
+870,James McBride
+871,Karen Marie Moning
+872,William Makepeace Thackeray
+873,John Carey
+874,Dominique Dill
+875,Cynthia D'Aprix Sweeney
+876,Bill Willingham
+877,Lan Medina
+878,Steve Leialoha
+879,Craig Hamilton
+880,James Jean
+881,David    Allen
+882,James Redfield
+883,Huntley Fitzpatrick
+884,Chetan Bhagat
+885,Laurell K. Hamilton
+886,Rosemarie Morgan
+887,Shannon Russell
+888,Mark Z. Danielewski
+889,Willa Cather
+890,Susan Beth Pfeffer
+891,Jon Stewart
+892,Ben Karlin
+893,David Javerbaum
+894,Rich Bloomquist
+895,Steve Bodow
+896,Tim Carvell
+897,Eric Drysdale
+898,J.R. Havlan
+899,Scott Jacobson
+900,Tom Johnson
+901,Rob Kutner
+902,Chris Regan
+903,Jason Reich
+904,Jason Ross
+905,Stephen Colbert
+906,Samantha Bee
+907,Rob Corddry
+908,Brendan Hay
+909,Ed Helms
+910,Don Piper
+911,Cecil Murphey
+912,Lao Tzu
+913,Gia-Fu Feng
+914,Jane English
+915,Chungliang Al Huang
+916,Rowena Pattee Kryder
+917,Toinette Lippe
+918,Jeffrey Archer
+919,Hans Christian Andersen
+920,Lily Owens
+921,Arthur Rackham
+922,Hans Richter
+923,Friedrich Nietzsche
+924,Walter Kaufmann
+925,Elizabeth Gaskell
+926,Alan Shelston
+927,Jaycee Dugard
+928,Amish Tripathi
+929,Aesop
+930,Laura Harris
+931,Laura Gibbs
+932,Matsuri Hino
+933,Tomo Kimura
+934,Anne McCaffrey
+935,Teodor Panasiński
+936,John D. Rateliff
+937,Joanne Harris
+938,Jay Anson
+939,Michael Ondaatje
+940,Jeri Johnson
+941,Colum McCann
+942,Harlan Coben
+943,Rachel Hawkins
+944,Austin Kleon
+945,Christina Lauren
+946,Joyce Carol Oates
+947,Scott McCloud
+948,Jon Ronson
+949,David Baldacci
+950,Jonathan Stroud
+951,Richard Dahm
+952,Paul Dinello
+953,Allison Silverman
+954,Michael Brumm
+955,Eric Drydale
+956,Rob Dubbin
+957,Glenn Eichler
+958,Peter Grosz
+959,Peter Gwinn
+960,Jay Katsir
+961,Laura Krafft
+962,Frank Lesser
+963,Tom Purcell
+964,Leon Uris
+965,Ursula Hegi
+966,Raymond Chandler
+967,Ellen DeGeneres
+968,Eowyn Ivey
+969,J. Lynn
+970,Allen Mandelbaum
+971,Eugenio Montale
+972,Benjamin Hoff
+973,Sarah Dunant
+974,David Lagercrantz
+975,George Goulding
+976,Emma Cline
+977,Shannon Hale
+978,Isaac Marion
+979,Everett H. Emerson
+980,Elif Shafak
+981,إليف شافاق
+982,ارسلان فصیحی
+983,محمد درويش
+984,Hajime Isayama
+985,Sheldon Drzka
+986,Olive Ann Burns
+987,Elena Ferrante
+988,Ann Goldstein
+989,Timothy Ferriss
+990,Robin S. Sharma
+991,Amor Towles
+992,Larry Niven
+993,Ruta Sepetys
+994,Andrew Clements
+995,Louise Erdrich
+996,Hanya Yanagihara
+997,Pia Guerra
+998,José Marzán Jr.
+999,Anne Tyler
+1000,Jennifer Bassett
+1001,Benjamin Alire Sáenz
+1002,Alfred Birnbaum
+1003,Johann David Wyss
+1004,Scott McKowen
+1005,Arthur Pober
+1006,Jennifer Probst
+1007,Watty Piper
+1008,Doris Hauman
+1009,George Hauman
+1010,Karen Joy Fowler
+1011,Alan Brennert
+1012,Frank E. Peretti
+1013,Jessica Sorensen
+1014,Lauren Groff
+1015,Brian Greene
+1016,Janell Cannon
+1017,Nancy Horan
+1018,Lorelei King
+1019,Flora Rheta Schreiber
+1020,Rosamunde Pilcher
+1021,Ronald Holt
+1022,Bill O'Reilly
+1023,Martin Dugard
+1024,John Flanagan
+1025,Ira Levin
+1026,Peter Straub
+1027,Katherine Boo
+1028,P.L. Travers
+1029,Mary Shepard
+1030,Sandra Cisneros
+1031,David Benioff
+1032,Jeaniene Frost
+1033,Peter de Jonge
+1034,James S.A. Corey
+1035,Ezra Jack Keats
+1036,Richard   Preston
+1037,Lynne Truss
+1038,Kim Harrison
+1039,Clement C. Moore
+1040,Jan Brett
+1041,Cynthia Hand
+1042,Lee Strobel
+1043,Carl Hiaasen
+1044,Virgil
+1045,Robert Fitzgerald
+1046,Daniel Quinn
+1047,Katie McGarry
+1048,Kennilworthy Whisp
+1049,Harry Allard
+1050,James  Marshall
+1051,Jerry N. Uelsmann
+1052,Trenton Lee Stewart
+1053,Carson Ellis
+1054,Jennifer E. Smith
+1055,Tom Robbins
+1056,Jenna Blum
+1057,Beth Revis
+1058,M. Scott Peck
+1059,Gertrude Chandler Warner
+1060,L. Kate Deal
+1061,A.S.A. Harrison
+1062,Caitlin Moran
+1063,Keith Richards
+1064,Anita Shreve
+1065,Don DeLillo
+1066,Stephen E. Ambrose
+1067,Charles Darwin
+1068,Craig Thompson
+1069,David Wroblewski
+1070,Christina Schwarz
+1071,Charles Bukowski
+1072,Kyle Freeman
+1073,Eiichirō Oda
+1074,Andy Nakatani
+1075,Peter S. Beagle
+1076,Angie Sage
+1077,Rudyard Kipling
+1078,Terry Hayes
+1079,Allen Ginsberg
+1080,William Carlos Williams
+1081,Richard Carlson
+1082,Adam Mansbach
+1083,Ricardo Cortés
+1084,Téa Obreht
+1085,Maria V. Snyder
+1086,Joseph Smith Jr.
+1087,Karin Slaughter
+1088,Yana Toboso
+1089,Robert Mighall
+1090,Emily Seife
+1091,Peter V. Brett
+1092,John Bunyan
+1093,Andrew R. MacAndrew
+1094,Ben Marcus
+1095,Carson McCullers
+1096,T.H. White
+1097,Christopher Paul Curtis
+1098,Alison Bechdel
+1099,Dan Ariely
+1100,أحمد مراد
+1101,Lynne Reid Banks
+1102,Jesse Andrews
+1103,Simon Winchester
+1104,Andrew Gross
+1105,Jasper Fforde
+1106,Faye Perozich
+1107,John Bolton
+1108,Daerick Gröss
+1109,Adam McCauley
+1110,Dalai Lama XIV
+1111,Howard C. Cutler
+1112,Anna Quindlen
+1113,L.J. Smith
+1114,Kevin Williamson
+1115,Julie Plec
+1116,Chuck Klosterman
+1117,Evelyn Waugh
+1118,Jessie Burton
+1119,Margaret Weis
+1120,Tracy Hickman
+1121,Julia Cameron
+1122,Joe Hill
+1123,Robert K. Massie
+1124,Marcus Luttrell
+1125,Patrick Robinson
+1126,Richard Wright
+1127,Veronica Rossi
+1128,Eric Ries
+1129,David Eddings
+1130,Roberto Aguirre-Sacasa
+1131,Mike Perkins
+1132,Laura       Martin
+1133,William L. Shirer
+1134,Jeff Smith
+1135,Steve Hamaker
+1136,Paz Pruneda
+1137,Brian Jacques
+1138,Karl Marx
+1139,Friedrich Engels
+1140,Gareth Stedman Jones
+1141,Ruth Ware
+1142,James Fenimore Cooper
+1143,William Styron
+1144,Bruce H. Wilkinson
+1145,Karen Thompson Walker
+1146,Julia Child
+1147,Alex Prud'Homme
+1148,Wendelin Van Draanen
+1149,Travis Bradberry
+1150,Jean Greaves
+1151,Patrick Lencioni
+1152,Robert McCloskey
+1153,Douglas Preston
+1154,Lincoln Child
+1155,Nicola Yoon
+1156,David Yoon
+1157,George Bernard Shaw
+1158,Louis de Bernières
+1159,Adam Johnson
+1160,Blake Ferris
+1161,Anjali Singh
+1162,Chaim Potok
+1163,Irving Stone
+1164,שמואל שניצר
+1165,Peggy Parish
+1166,Fritz Siebel
+1167,Jodi Ellen Malpas
+1168,W. Bruce Cameron
+1169,Sabaa Tahir
+1170,Helene Wecker
+1171,أحلام مستغانمي
+1172,Ahlam Mosteghanemi
+1173,Nicola Bradbury
+1174,Esphyr Slobodkina
+1175,Tamora Pierce
+1176,James Ellroy
+1177,Peter Glassman
+1178,Jung Chang
+1179,Guillermo del Toro
+1180,Chuck Hogan
+1181,Emily Dickinson
+1182,Thomas H. Johnson
+1183,Fred Gipson
+1184,Steve Martin
+1185,Frank Warren
+1186,Mary Norton
+1187,Beth Krush
+1188,Joe Krush
+1189,Alexandra Bracken
+1190,Norman Vincent Peale
+1191,Nina Bawden
+1192,Hiro Mashima
+1193,William Flanagan
+1194,Nate  Taylor
+1195,Solomon Northup
+1196,Nathaniel Philbrick
+1197,Ayaan Hirsi Ali
+1198,Nassim Nicholas Taleb
+1199,Aleksandr Solzhenitsyn
+1200,H.T. Willetts
+1201,Walter M. Miller Jr.
+1202,Colm Tóibín
+1203,Lauren DeStefano
+1204,J.D. Vance
+1205,Stephen Crane
+1206,Randall Munroe
+1207,Steven Erikson
+1208,Colson Whitehead
+1209,Cora Carmack
+1210,J.M. Coetzee
+1211,Arnold Lobel
+1212,B.A. Paris
+1213,Michael Shaara
+1214,Sharon M. Draper
+1215,Amanda Hocking
+1216,Boris Pasternak
+1217,Max Hayward
+1218,Manya Harari
+1219,John Bayley
+1220,Blake Crouch
+1221,P.D. James
+1222,Jane Hamilton
+1223,Frank  Muller
+1224,C.J. Critt
+1225,O. Henry
+1226,Lisbeth Zwerger
+1227,Tom Wolfe
+1228,William S. Burroughs
+1229,James Grauerholz
+1230,Barry  Miles
+1231,Kelley Jones
+1232,Charles Vess
+1233,Colleen Doran
+1234,Steve Erickson
+1235,Lech Jęczmyk
+1236,Maureen Johnson
+1237,Lauren Myracle
+1238,Atul Gawande
+1239,Henrik Ibsen
+1240,Michael   Meyer
+1241,James A. Michener
+1242,Richard Yates
+1243,Rachel Cohn
+1244,Tom Stoppard
+1245,Henry Popkin
+1246,Alex Garland
+1247,Beth Hoffman
+1248,Jenna Lamia
+1249,Raymond E. Feist
+1250,Jennifer Crusie
+1251,Nelson Mandela
+1252,Bryce Courtenay
+1253,Dashiell Hammett
+1254,Daniel Goleman
+1255,Munro Leaf
+1256,Robert Lawson
+1257,Walter Scott
+1258,Kiersten White
+1259,Adriana Trigiani
+1260,MacLeod Andrews
+1261,Andre Agassi
+1262,J.R. Moehringer
+1263,Anthony Horowitz
+1264,Dick Hill
+1265,Richard Ferrone
+1266,Daniel H. Pink
+1267,Jeph Loeb
+1268,Gregory Wright
+1269,Richard Starkings
+1270,Jean-Paul Sartre
+1271,Lloyd Alexander
+1272,Hayden Carruth
+1273,John Eldredge
+1274,Peter Ackroyd
+1275,Ed Glinert
+1276,Doreen Cronin
+1277,Betsy Lewin
+1278,Kendare Blake
+1279,Avi
+1280,Robert Goolrick
+1281,Leif Enger
+1282,Janette Sebring Lowrey
+1283,Gustaf Tenggren
+1284,Maeve Binchy
+1285,Kate Jacobs
+1286,David Foster Wallace
+1287,Emma Chase
+1288,John Wyndham
+1289,Patrick deWitt
+1290,Marcelo Barbão
+1291,Shilpi Somaya Gowda
+1292,Montserrat Mira
+1293,Katherine Duncan-Jones
+1294,Ron Hall
+1295,Denver Moore
+1296,Tracy Kidder
+1297,Mark  Lawrence
+1298,Nancy Farmer
+1299,Walt Whitman
+1300,D.H. Lawrence
+1301,Doris Lessing
+1302,Chester Brown
+1303,George S. Clason
+1304,Leigh Eddings
+1305,Goran Skrobonja
+1306,Sarah Addison Allen
+1307,Frederick Douglass
+1308,Greg Behrendt
+1309,Liz Tuccillo
+1310,Alev Lytle Croutier
+1311,Rachel Caine
+1312,Stasi Eldredge
+1313,Peter David
+1314,Robin Furth
+1315,Jae Lee
+1316,Richard Isanove
+1317,Ruth Ozeki
+1318,Tucker Max
+1319,Jay Crownover
+1320,Charlotte Connan de vries
+1321,Robert B. Cialdini
+1322,Stephen Marlowe
+1323,Louise Fitzhugh
+1324,Sarah Waters
+1325,Marian Keyes
+1326,Louise Penny
+1327,John Ajvide Lindqvist
+1328,Benjamin F. Fisher
+1329,Morgan Matson
+1330,Oswald Chambers
+1331,Andrea Cremer
+1332,Naomi Novik
+1333,Alfred Lansing
+1334,Rebecca Stead
+1335,Phyllis Reynolds Naylor
+1336,Jo Nesbø
+1337,Don Bartlett
+1338,Stephen Kendrick
+1339,Alex Kendrick
+1340,Ben Sherwood
+1341,Rebecca Donovan
+1342,Sidney Sheldon
+1343,M.C. Escher
+1344,Bruce Brooks Pfeiffer
+1345,Donna Woolfolk Cross
+1346,Sebastian Faulks
+1347,Joshua Foer
+1348,Sue Miller
+1349,Maxine Paetro
+1350,Norman Bridwell
+1351,Katy Evans
+1352,Anne Brontë
+1353,Stevie Davies
+1354,Walter Farley
+1355,Keith Ward
+1356,Tomie dePaola
+1357,R.L. Mathewson
+1358,David Bayles
+1359,Ted Orland
+1360,Hayden Herrera
+1361,C.C. Hunter
+1362,Mo Willems
+1363,Henry James
+1364,Patricia Crick
+1365,Gustave Doré
+1366,Charlotte Perkins Gilman
+1367,Noah Hawley
+1368,محمد صادق
+1369,B.A. Shapiro
+1370,Marilynne Robinson
+1371,Thomas Pynchon
+1372,David Alabort
+1373,Manuel Espín
+1374,Terry Brooks
+1375,Ann-Marie MacDonald
+1376,Tracey Garvis-Graves
+1377,Miep Gies
+1378,Alison Leslie Gold
+1379,Clive Cussler
+1380,Michael Bond
+1381,Peggy Fortnum
+1382,Nelson DeMille
+1383,Rumiko Takahashi
+1384,David Seltzer
+1385,Tom Rob Smith
+1386,Nancy E. Turner
+1387,Amanda Hopkinson
+1388,Nick Caistor
+1389,Audrey Penn
+1390,Ruth E. Harper
+1391,Nancy M. Leak
+1392,John Elder Robison
+1393,Sherrilyn Kenyon
+1394,Gabrielle Charbonnet
+1395,Curtis Sittenfeld
+1396,Anthony Kiedis
+1397,Larry Sloman
+1398,Brigitte Walitzek
+1399,Gail Carriger
+1400,Lisa McMann
+1401,Siddhartha Mukherjee
+1402,Deepak Chopra
+1403,Anne Lamott
+1404,Kerstin Gier
+1405,Timothy Zahn
+1406,Robin Cook
+1407,Louise L. Hay
+1408,Emma Straub
+1409,Oliver Pötzsch
+1410,Lee Chadeayne
+1411,Patricia C. Wrede
+1412,Peter de Sève
+1413,John Sandford
+1414,Tami Hoag
+1415,Melanie Benjamin
+1416,David Shannon
+1417,William Strunk Jr.
+1418,R.A. Salvatore
+1419,Jerry Pournelle
+1420,John  Williams
+1421,John McGahern
+1422,David Cote
+1423,Stephen Schwartz
+1424,Joan Marcus
+1425,Winnie Holzman
+1426,Garth Ennis
+1427,Steve Dillon
+1428,Joe R. Lansdale
+1429,Edmond Rostand
+1430,Eteel Lawson
+1431,Lowell Bair
+1432,Anne Fadiman
+1433,J. Kenner
+1434,Steve Parkhouse
+1435,Chris Bachalo
+1436,Michael Zulli
+1437,Clive Barker
+1438,Eleanor H. Porter
+1439,J.H. Williams III
+1440,Dave Stewart
+1441,Anthony  Ryan
+1442,Howard Pyle
+1443,Lawrence Hill
+1444,Richard Francis Burton
+1445,A.S. Byatt
+1446,Lily King
+1447,Louis Darling
+1448,Tracy Dockray
+1449,Carrie Ryan
+1450,Eleanor Catton
+1451,Chip Heath
+1452,Dan Heath
+1453,Piers Paul Read
+1454,Joyce Meyer
+1455,أثير عبدالله النشمي
+1456,Richard Castle
+1457,Amazon
+1458,Iain Banks
+1459,Marisha Pessl
+1460,Rob Lowe
+1461,Kevin Kwan
+1462,Robert Dugoni
+1463,Mike Mignola
+1464,John Byrne
+1465,Francine du Plessix Gray
+1466,Joachim Neugroschel
+1467,Shirley Jackson
+1468,Laura   Miller
+1469,Dodie Smith
+1470,John Jakes
+1471,Marcus Aurelius
+1472,Martin Hammond
+1473,Diskin Clay
+1474,Dave Barry
+1475,Ridley Pearson
+1476,Greg Call
+1477,Sigmund Freud
+1478,Mary Karr
+1479,Raine Miller
+1480,Jeff VanderMeer
+1481,Leonard Mlodinow
+1482,Reza Aslan
+1483,Jan-Philipp Sendker
+1484,Kevin Wiliarty
+1485,Iain M. Banks
+1486,David J. Schwartz
+1487,Carlo Collodi
+1488,Monteiro Lobato
+1489,Robin LaFevers
+1490,Stormie Omartian
+1491,Henry Miller
+1492,Brian Sibley
+1493,Alice Hoffman
+1494,John Howard Griffin
+1495,Jonathan Kellerman
+1496,Robert James Waller
+1497,Mark Bittman
+1498,Wassily Kandinsky
+1499,Winston Groom
+1500,Justin O'Brien
+1501,Carolyn G. Heilbrun
+1502,Italo Calvino
+1503,Patricia MacLachlan
+1504,يوسف زيدان
+1505,Ian Falconer
+1506,Brené Brown
+1507,Eben Alexander
+1508,A.J. Jacobs
+1509,Katherine Dunn
+1510,Dudley Fitts
+1511,Elena Bono
+1512,Robert Penn Warren
+1513,Vince Flynn
+1514,Hannah Kent
+1515,Peter Mayle
+1516,Bagram Ibatoulline
+1517,Martin Cruz Smith
+1518,Tara Conklin
+1519,Karen Hesse
+1520,Elizabeth Wein
+1521,N.K. Sandars
+1522,Anna Godbersen
+1523,Philip Roth
+1524,Gena Showalter
+1525,Elizabeth Berg
+1526,Yoshiki Nakamura
+1527,Paolo Bacigalupi
+1528,Richard Allen Cave
+1529,Ilona Andrews
+1530,Irène Némirovsky
+1531,Sandra Smith
+1532,Vincent van Gogh
+1533,Ronald de Leeuw
+1534,Mark Roskill
+1535,Arnold J. Pomerans
+1536,Grant Morrison
+1537,Hillary Jordan
+1538,Mark Bowden
+1539,V.E. Schwab
+1540,Victoria Schwab
+1541,David Grann
+1542,Trudi Canavan
+1543,Patricia McCormick
+1544,Jane Smiley
+1545,Kent Haruf
+1546,Daniel Clowes
+1547,Ivan Turgenev
+1548,George Reavy
+1549,Jane Costlow
+1550,Eliyahu M. Goldratt
+1551,Jeff Cox
+1552,Claudia Gray
+1553,Ashlee Vance
+1554,Mark Waid
+1555,Alex Ross
+1556,Elliot S. Maggin
+1557,Henri Charrière
+1558,Chris Colfer
+1559,Brandon Dorman
+1560,David Ebershoff
+1561,Walter Dean Myers
+1562,Kevin Hearne
+1563,Kim Stanley Robinson
+1564,Elaine Hedges
+1565,Heidi Murkoff
+1566,Arlene Eisenberg
+1567,Sandee Hathaway
+1568,Peter Thiel
+1569,Blake  Masters
+1570,Katharine Kroeber Wiley
+1571,Jim Gaffigan
+1572,Ron Chernow
+1573,Various
+1574,Nikolai Gogol
+1575,Robert A. Maguire
+1576,Elle Kennedy
+1577,Arlene Mosel
+1578,Blair Lent
+1579,Tina Reber
+1580,Penelope Douglas
+1581,Alison Weir
+1582,Yevgeny Zamyatin
+1583,Clarence Brown
+1584,Alan Paton
+1585,Brian Froud
+1586,Alan Lee
+1587,Aprilynne Pike
+1588,Cecily von Ziegesar
+1589,Yuval Noah Harari
+1590,Johnny Kansas
+1591,Stephanie Stehling
+1592,Heather McDonald
+1593,Roy Handler
+1594,Brad Wollack
+1595,Amber Mazzola
+1596,Josh Wolf
+1597,Shoshanna Handler
+1598,Eva Magdalenski
+1599,Amy Meyer
+1600,Glen Handler
+1601,Dave Mallow
+1602,Sarah Colonna
+1603,M. Leighton
+1604,Henning Mankell
+1605,Steven T. Murray
+1606,Keith David
+1607,Anthony Heald
+1608,Shari Lapena
+1609,Ann Leckie
+1610,Jerry I. Porras
+1611,Allen Eskens
+1612,Eric Wilson
+1613,Jack Higgins
+1614,David Wong
+1615,Ann Druyan
+1616,Lucy Christopher
+1617,Stanisław Lem
+1618,Elizabeth Wurtzel
+1619,Daniel J. Levitin
+1620,Julia Quinn
+1621,Lorraine Hansberry
+1622,Richard K. Morgan
+1623,A.J. Banner
+1624,Jean-Dominique Bauby
+1625,Jeremy Leggatt
+1626,Chevy Stevens
+1627,Charles C. Mann
+1628,Kay Redfield Jamison
+1629,Sarah  Young
+1630,Edward Albee
+1631,Andrzej Sapkowski
+1632,Jacqueline Carey
+1633,Eric Metaxas
+1634,A.W. Tozer
+1635,Jacqueline Winspear
+1636,Dot Hutchison
+1637,R.K. Lilley
+1638,Alexandra Adornetto
+1639,Kiran Desai
+1640,Johann Wolfgang von Goethe
+1641,Burton Pike
+1642,Alexandra Fuller
+1643,Robin McKinley
+1644,Mark Zug
+1645,سعود السنعوسي
+1646,Saud Alsanousi
+1647,Rae Carson
+1648,Ann Aguirre
+1649,Dava Sobel
+1650,Neil Armstrong
+1651,Peter Salm
+1652,James W. Loewen
+1653,Gabriel Rodríguez
+1654,Alexandra Ripley
+1655,Blaine Harden
+1656,Sarah Thornton
+1657,Dave Ramsey
+1658,Richard Atwater
+1659,Florence Atwater
+1660,Fred Marcellino
+1661,George Saunders
+1662,Thomas J. Stanley
+1663,William D. Danko
+1664,Bob Dylan
+1665,George Selden
+1666,Oliver  Harris
+1667,Roger Fisher
+1668,William Ury
+1669,Bruce Patton
+1670,Kerry Lonsdale
+1671,Samantha Towle
+1672,Madeline Miller
+1673,Amy Schumer
+1674,Krishna-Dwaipayana Vyasa
+1675,Simon Brodbeck
+1676,Juan Mascaró
+1677,Paul Auster
+1678,Pam Muñoz Ryan
+1679,Candace Bushnell
+1680,R.J. Hollingdale
+1681,Michael Tanner
+1682,Dave Cullen
+1683,Laila Ibrahim
+1684,Mark Owen
+1685,Kevin Maurer
+1686,Laura Moriarty
+1687,Matt Wagner
+1688,George Pratt
+1689,Dick Giordano
+1690,P. Craig Russell
+1691,Harlan Ellison
+1692,Clare Mackintosh
+1693,H.G. Bissinger
+1694,David Sheff
+1695,Ovid
+1696,David Raeburn
+1697,Denis Feeney
+1698,Julia Alvarez
+1699,Robert Morgan
+1700,Bo Hampton
+1701,Tracey Hampton
+1702,Washington Irving
+1703,Jen Lancaster
+1704,Wallace Stegner
+1705,John le Carré
+1706,Elin Hilderbrand
+1707,Tad Williams
+1708,Jan Karon
+1709,Tony Hsieh
+1710,Erika Johansen
+1711,Gordon Korman
+1712,Holly Black
+1713,Tarryn Fisher
+1714,Elizabeth Haynes
+1715,Richard Lancelyn Green
+1716,Ronald Knox
+1717,Julian Symons
+1718,James Rollins
+1719,Oliver Stallybrass
+1720,Pankaj Mishra
+1721,Rachel Hartman
+1722,Erich Segal
+1723,Kevin Henkes
+1724,Wendy Higgins
+1725,Herman Wouk
+1726,Bernard Cornwell
+1727,Michael E. Gerber
+1728,James Howe
+1729,Deborah Howe
+1730,Alan Daniel
+1731,Jussi Adler-Olsen
+1732,Lisa Hartford
+1733,John Connolly
+1734,Bill Clinton
+1735,Linda Sue Park
+1736,Nobuhiro Watsuki
+1737,Kenichiro Yagi
+1738,Miranda Kenneally
+1739,Joe Simpson
+1740,Simms Taback
+1741,Dan Millman
+1742,Barbara Demick
+1743,Jack Welch
+1744,Suzy Welch
+1745,Gail McHugh
+1746,Jonah Lehrer
+1747,Laurie R. King
+1748,Jean de Brunhoff
+1749,Merle S. Haas
+1750,Tom Rachman
+1751,Katja Millay
+1752,Jenny Downham
+1753,Simone Beck
+1754,Louisette Bertholle
+1755,Kazue Kato
+1756,John Werry
+1757,Mohsin Hamid
+1758,Jennifer A. Nielsen
+1759,John Updike
+1760,Daniel Todd Gilbert
+1761,T.S. Eliot
+1762,Else Holmelund Minarik
+1763,Tony DiTerlizzi
+1764,David Platt
+1765,Robert Greene
+1766,Joost Elffers
+1767,Jean Craighead George
+1768,Susanna Kearsley
+1769,Rosalyn Landor
+1770,Peter Lerangis
+1771,Hubert Selby Jr.
+1772,Darren Aronofsky
+1773,Richard Price
+1774,Erin Hunter
+1775,Dee Brown
+1776,Władysław Szpilman
+1777,Maya Banks
+1778,Ian Edginton
+1779,I.N.J. Culbard
+1780,Robert McCammon
+1781,China Miéville
+1782,Carrie Jones
+1783,Geoffrey Crayon
+1784,William L. Hedges
+1785,David Wilkerson
+1786,Cynthia Lord
+1787,Karen Russell
+1788,Mark Kurlansky
+1789,Μαρία Λαϊνά
+1790,Ignes Sodre
+1791,Og Mandino
+1792,Ian Fleming
+1793,Paullina Simons
+1794,A.G. Riddle
+1795,Julie James
+1796,Andy Kubert
+1797,Peter Sanderson
+1798,Peter Heller
+1799,村上 春樹
+1800,Sheila Burnford
+1801,Frank Quitely
+1802,Fiona Barton
+1803,Patrick Carman
+1804,Marie Rutkoski
+1805,Sapphire
+1806,Atsushi Ohkubo
+1807,William Kent Krueger
+1808,Gene Luen Yang
+1809,Eugene Bradley Coco
+1810,Ron Dias
+1811,Walt Disney Company
+1812,K.A. Tucker
+1813,Christopher Marlowe
+1814,Anthony Robbins
+1815,Tony Robbins
+1816,Frederick L. Covan
+1817,Diane Chamberlain
+1818,Octavia E. Butler
+1819,Henry Cloud
+1820,John Townsend
+1821,Luca Marinelli
+1822,John C. Maxwell
+1823,Zig Ziglar
+1824,J. Sterling
+1825,Sarah Ban Breathnach
+1826,Moira Young
+1827,Edgar Rice Burroughs
+1828,Victoria Finlay
+1829,Ernest J. Gaines
+1830,Gene Zion
+1831,Margaret Bloy Graham
+1832,Hiro Fujiwara
+1833,Nick Bantock
+1834,أحمد خالد توفيق
+1835,Ann Rule
+1836,Joel Schick
+1837,Julie Orringer
+1838,Arthur Morey
+1839,Keith Wilson
+1840,Tim Curry
+1841,Ben Aaronovitch
+1842,Vikram Seth
+1843,Amy Sedaris
+1844,Peter  Swanson
+1845,Patricia Schultz
+1846,Max Lucado
+1847,Renee Ahdieh
+1848,Nicholas D. Kristof
+1849,Sheryl WuDunn
+1850,Daniel Handler
+1851,Maira Kalman
+1852,Mary Doria Russell
+1853,Charlie N. Holmberg
+1854,Steve Harvey
+1855,Candice Millard
+1856,Jonathan Lethem
+1857,Emerson Eggerichs
+1858,Jerry W. Ward Jr.
+1859,Lalita Tademy
+1860,James D. Bradley
+1861,Ron Powers
+1862,Mahatma Gandhi
+1863,Lance Armstrong
+1864,Sally Jenkins
+1865,Helen Macdonald
+1866,Christopher Yost
+1867,Pasqual Ferry
+1868,Frank D'Armata
+1869,Karuho Shiina
+1870,C.J. Roberts
+1871,James Allen
+1872,Nina George
+1873,Simon Pare
+1874,Ann Voskamp
+1875,Robert Bloch
+1876,Alistair MacLean
+1877,Clint Willis
+1878,Rupi Kaur
+1879,Rosamund Lupton
+1880,Liu Cixin
+1881,Ken Liu
+1882,Mark Millar
+1883,Kilian Plunkett
+1884,Andrew Robinson
+1885,Walden Wong
+1886,Dave Johnson
+1887,Julia Glass
+1888,Benjamin Franklin
+1889,Lewis Leary
+1890,Timothy J. Keller
+1891,W. Chan Kim
+1892,Renée Mauborgne
+1893,Audrey Wood
+1894,Don    Wood
+1895,Matthew FitzSimmons
+1896,Vernor Vinge
+1897,Caroline B. Cooney
+1898,Robert Lopshire
+1899,Sophie Jordan
+1900,Jessica Park
+1901,Richard Flanagan
+1902,A.N. Roquelaure
+1903,Jennifer Worth
+1904,Susan Elizabeth Phillips
+1905,Stendhal
+1906,Roger Gard
+1907,Catherine Fisher
+1908,Bev Vincent
+1909,Josephine Angelini
+1910,N.H. Kleinbaum
+1911,Emily Bleeker
+1912,Paramahansa Yogananda
+1913,Alvin Schwartz
+1914,Stephen Gammell
+1915,John Hersey
+1916,Jennifer Brown
+1917,Kasie West
+1918,Karen Armstrong
+1919,Pablo Neruda
+1920,W.S. Merwin
+1921,Cristina García
+1922,Thomas More
+1923,Paul Turner
+1924,Pseudonymous Bosch
+1925,Gilbert Ford
+1926,Danielle  Paige
+1927,Aimee Bender
+1928,Dai Sijie
+1929,Ina Rilke
+1930,Roxane Gay
+1931,Amy Chua
+1932,Noelle Stevenson
+1933,Giada De Laurentiis
+1934,Jeanette Winterson
+1935,Ravinder Singh
+1936,Betty MacDonald
+1937,Alexandra Boiger
+1938,Dan   Harris
+1939,Ina Garten
+1940,Quentin Bacon
+1941,Sena Jeter Naslund
+1942,CLAMP
+1943,Anthony Gerard
+1944,Darren Shan
+1945,Kevin O'Neill
+1946,M.T. Anderson
+1947,Nalini Singh
+1948,Euripides
+1949,Rex Warner
+1950,Cinda Williams Chima
+1951,Hannah Hurnard
+1952,Charles Burns
+1953,Therese Anne Fowler
+1954,Catherine Ryan Hyde
+1955,Martha Hall Kelly
+1956,Anthony Marra
+1957,Will Schwalbe
+1958,Lauren Barnholdt
+1959,Warren Ellis
+1960,Darick Robertston
+1961,George W. Bush
+1962,John Schoenherr
+1963,Jon Meacham
+1964,Mia Sheridan
+1965,Alyson Richman
+1966,Girolamo De Michele
+1967,Alastair McEwen
+1968,Robert Graves
+1969,Joelle Charbonneau
+1970,Kirsty Moseley
+1971,Darynda Jones
+1972,Amanda Lindhout
+1973,Sara Corbett
+1974,Vera Brosgol
+1975,Jean Rhys
+1976,John Fowles
+1977,Caroline Kepnes
+1978,Colleen Houck
+1979,Jacqueline Woodson
+1980,Mira Grant
+1981,Gwyn Hyman Rubio
+1982,Steve Berry
+1983,Katherine Howe
+1984,Kylie Scott
+1985,Emma Healey
+1986,Isabel Wilkerson
+1987,Claire North
+1988,Barbara W. Tuchman
+1989,John Marsden
+1990,Robert M. Edsel
+1991,Bret Witter
+1992,Ava Dellaira
+1993,Helen Bryan
+1994,Yaa Gyasi
+1995,John Romita Jr.
+1996,Rob Liefeld
+1997,Immaculée Ilibagiza
+1998,Steve Erwin
+1999,Joël Dicker
+2000,Shirley Kubo
+2001,Koushun Takami
+2002,Yuji Oniki
+2003,Nevil Shute
+2004,Sophia Amoruso
+2005,Elizabeth Peters
+2006,Daniel Silva
+2007,Edward Gorey
+2008,Stephen Baxter
+2009,Steven Pressfield
+2010,Robert McKee
+2011,Raymond Carver
+2012,Michael J. Sullivan
+2013,W. Somerset Maugham
+2014,Benjamin DeMott
+2015,Lisa Gardner
+2016,Virginia Lee Burton
+2017,Vicki Myron
+2018,Soman Chainani
+2019,Margret Rey
+2020,Naoko Takeuchi
+2021,Gurihiru
+2022,Sarah Vowell
+2023,MaryJanice Davidson
+2024,Bill Moyers
+2025,Jo Baker
+2026,Cary Elwes
+2027,Joe Layden
+2028,Rob Reiner
+2029,Peggy Rathmann
+2030,Robyn Schneider
+2031,Jude Watson
+2032,Frank W. Abagnale
+2033,Stan Redding
+2034,Gary Zukav
+2035,Josh Malerman
+2036,Dan Wells
+2037,Timothy Egan
+2038,Ellen Marie Wiseman
+2039,Scott Snyder
+2040,Greg Capullo
+2041,Jonathan Glapion
+2042,Raymond Khoury
+2043,Kathy Griffin
+2044,Aaron Asher
+2045,Nicholas Evans
+2046,Sherry Argov
+2047,Edwin A. Abbott
+2048,Banesh Hoffmann
+2049,Tim Tharp
+2050,Peter D. Kramer
+2051,Rainer Funk
+2052,Shawn McManus
+2053,Bryan Talbot
+2054,Stan Woch
+2055,Mary E. Pearson
+2056,Eleanor Brown
+2057,Tom Perrotta
+2058,Mihaly Csikszentmihalyi
+2059,Portia de Rossi
+2060,Lisa Kleypas
+2061,Carl Bernstein
+2062,Bob Woodward
+2063,Gary Shteyngart
+2064,Michelle Rowen
+2065,Douglas R. Hofstadter
+2066,Robert Frost
+2067,Edward Connery Lathem
+2068,Rodman Philbrick
+2069,Philip Yancey
+2070,Åsne Seierstad
+2071,Ingrid Christopherson
+2072,D.J. MacHale
+2073,Chelsea M. Cameron
+2074,Arthur Hailey
+2075,Harold Bloom
+2076,Terry Southern
+2077,David H. Goldsmith
+2078,James Lundquist
+2079,Lawrence R. Broer
+2080,Peter J. Reed
+2081,Loree Rackstraw
+2082,William S. Doxey
+2083,Jerome Klinkowitz
+2084,Richard Giannone
+2085,John L. Simons
+2086,Leonard Mustazza
+2087,Zoltan Ab di-Nagy
+2088,Peter Freese
+2089,Wendy B. Faris
+2090,Alan Tiegreen
+2091,Alexander Pushkin
+2092,James E. Falen
+2093,Amie Kaufman
+2094,Meagan Spooner
+2095,Alison Goodman
+2096,Carolyn Keene
+2097,Russell H. Tandy
+2098,Sara Paretsky
+2099,Hugh Lofting
+2100,Lara Adrian
+2101,Geoff Dyer
+2102,Barbara Taylor Bradford
+2103,Nicole  Williams
+2104,Sarah Ockler
+2105,Sharon L. Lechter
+2106,Camilla Läckberg
+2107,Donna Mabry
+2108,Georgia Cates
+2109,Mary Higgins Clark
+2110,Jason Baker
+2111,Donna Freed
+2112,Thrity Umrigar
+2113,Burton Raffel
+2114,Neil D. Isaacs
+2115,Jerome K. Jerome
+2116,Edward Abbey
+2117,Tom Rath
+2118,Edward Rutherfurd
+2119,Bella Forrest
+2120,Madeleine Wickham
+2121,Byron Glaser
+2122,Bill D. Fountain
+2123,Jean Kwok
+2124,Leonardo da Vinci
+2125,H. Anna Suh
+2126,Mollie Katzen
+2127,Orhan Pamuk
+2128,Erdağ M. Göknar
+2129,Carlos Castaneda
+2130,Marcia Brown
+2131,John   Williams
+2132,Mark Buckingham
+2133,Tori Amos
+2134,Catherine Marshall
+2135,Carol S. Dweck
+2136,Richard H. Thaler
+2137,Cass R. Sunstein
+2138,Susan Cooper
+2139,Richard Paige
+2140,Kate Mosse
+2141,Joseph J. Ellis
+2142,Lawrence Wright
+2143,Young Kim
+2144,Samuel Taylor Coleridge
+2145,Michael Martchenko
+2146,H. Rider Haggard
+2147,Jill Thompson
+2148,Vince Locke
+2149,Ursule Molinaro
+2150,John Watkiss
+2151,Duncan Eagleson
+2152,Kent Williams
+2153,Samantha Shannon
+2154,Helen Small
+2155,Stephen Wall
+2156,Jacqueline Susann
+2157,Radwa Ashour
+2158,رضوى عاشور
+2159,Michael Rosen
+2160,Helen Oxenbury
+2161,Howard Roughan
+2162,Peter F. Hamilton
+2163,Thomas Rockwell
+2164,Heather Gudenkauf
+2165,David Herbert Donald
+2166,Graham Greene
+2167,Robert  Stone
+2168,Katie Ashley
+2169,Patrick O'Brian
+2170,Akira Toriyama
+2171,Alastair Reynolds
+2172,Rachel Renée Russell
+2173,Kresley Cole
+2174,Micah Sparks
+2175,Amy Plum
+2176,Anne Morrow Lindbergh
+2177,John Perkins
+2178,Jorge Luis Borges
+2179,Anthony Kerrigan
+2180,Sejal Badani
+2181,Amanda Coplin
+2182,Mikhail Lermontov
+2183,Paul Foote
+2184,Edmund Morris
+2185,M.M. Kaye
+2186,Jasinda Wilder
+2187,Donna VanLiere
+2188,Rory Freedman
+2189,Kim Barnouin
+2190,Kristen Ashley
+2191,Alice Schroeder
+2192,Julie Garwood
+2193,Maureen Freely
+2194,Betty Crocker
+2195,Michael Ledwidge
+2196,Holly Goldberg Sloan
+2197,Angela Dawe
+2198,Richard Connell
+2199,Cory Doctorow
+2200,Jalaluddin Rumi
+2201,Coleman Barks
+2202,William R. Forstchen
+2203,Helen Gardner
+2204,Fred S. Kleiner
+2205,Christin J. Mamiya
+2206,Miranda July
+2207,Jack Canfield
+2208,Mark Victor Hansen
+2209,Terry Windling
+2210,Jane Yolen
+2211,Alan Weisman
+2212,Angeline Goreau
+2213,Ami McKay
+2214,Ingrid Law
+2215,Bill Simmons
+2216,عائض القرني
+2217,A.P.J. Abdul Kalam
+2218,Arun Tiwari
+2219,Nate Silver
+2220,Gary Russell
+2221,Olivia Cunning
+2222,Marjorie Flack
+2223,Kurt Wiese
+2224,Simon Sinek
+2225,Dorothy Allison
+2226,Daniel Suarez
+2227,Joy Adamson
+2228,Alfred Bester
+2229,Rosamund Hodge
+2230,Shaun Tan
+2231,مصطفى محمود
+2232,Claire Messud
+2233,Augustine of Hippo
+2234,Henry Chadwick
+2235,Albert Cook Outler
+2236,Cathy Marie Buchanan
+2237,Chanda Hahn
+2238,Sarah Silverman
+2239,Patricia Highsmith
+2240,Christine Feehan
+2241,Lauren Beukes
+2242,Diane Ackerman
+2243,Chris Hadfield
+2244,Joanna Cole
+2245,Bruce Degen
+2246,Daniel Abraham
+2247,Tommy Patterson
+2248,Bret Lott
+2249,خولة حمدي
+2250,Ellen Schreiber
+2251,Adrian Conan Doyle
+2252,John Dickson Carr
+2253,Joshua Ferris
+2254,Monica  Murphy
+2255,Hisaya Nakajo
+2256,David Ury
+2257,Juliet Marillier
+2258,Seth Godin
+2259,Susanne Kuhlmann-Krieg
+2260,Roland Barthes
+2261,Andrew Davidson
+2262,Elizabeth  Smart
+2263,Chris Stewart
+2264,Michael Buckley
+2265,Peter Ferguson
+2266,Stephen Briggs
+2267,Caragh M. O'Brien
+2268,Derek Landy
+2269,Tom Percival
+2270,Andy Warhol
+2271,Michael Slater
+2272,B.J. Novak
+2273,Nathan Filer
+2274,Madeleine Roux
+2275,John Piper
+2276,Lauren Graham
+2277,Becky Albertalli
+2278,Pam Morris
+2279,A.G. Howard
+2280,Primo Levi
+2281,Stuart J. Woolf
+2282,Jordan Stump
+2283,Susan Vreeland
+2284,William Steig
+2285,Carolyn Jessop
+2286,Laura Palmer
+2287,Stephen R. Donaldson
+2288,Marcus Buckingham
+2289,Curt Coffman
+2290,Thornton Wilder
+2291,Donald Margulies
+2292,Tappan Wilder
+2293,Emily Carroll
+2294,Ayana Mathis
+2295,Gary Saul Morson
+2296,Honoré de Balzac
+2297,Ted Hughes
+2298,Andrew Ross Sorkin
+2299,Susan Shillinglaw
+2300,Zoe Sugg
+2301,Siobhan Curham
+2302,Carol Ryrie Brink
+2303,J.I. Packer
+2304,Marc Hempel
+2305,Richard Case
+2306,D'Israeli
+2307,Teddy Kristiansen
+2308,Glyn Dillon
+2309,Dean Ormston
+2310,Kevin Nowlan
+2311,Frank McConnell
+2312,Mike Allred
+2313,Gary Amaro
+2314,David Giordano
+2315,Tony Harris
+2316,Shea Anton Pensa
+2317,Alec Stevens
+2318,Jerry Pinkney
+2319,Monica Ali
+2320,Felix Salten
+2321,Barbara Cooney
+2322,Herodotus
+2323,Aubrey de Sélincourt
+2324,John M. Marincola
+2325,K. Bromberg
+2326,Matthew Pearl
+2327,Kimberly Derting
+2328,A. Roger Merrill
+2329,Rebecca R. Merrill
+2330,Nancy Garden
+2331,Malorie Blackman
+2332,Harriet Jacobs
+2333,Kristen Proby
+2334,T. Harv Eker
+2335,Hans Hermann
+2336,Molly McAdams
+2337,Julie Otsuka
+2338,Jennifer McMahon
+2339,Marina Keegan
+2340,Paolo Giordano
+2341,Shaun Whiteside
+2342,Skottie Young
+2343,G. Willow Wilson
+2344,Adrian Alphona
+2345,Gennifer Choldenko
+2346,Pamela Druckerman
+2347,Abby Craden
+2348,Megan Whalen Turner
+2349,Sarah Winman
+2350,Lang Leav
+2351,Tom Franklin
+2352,Rainer Maria Rilke
+2353,Reginald Snell
+2354,Franz Xaver Kappus
+2355,Anna Banks
+2356,Charles Baudelaire
+2357,Lee Goldberg
+2358,Pierre-Ambroise Choderlos de Laclos
+2359,Douglas Parmée
+2360,E. Nesbit
+2361,Irwin Shaw
+2362,Gilly Macmillan
+2363,Sheri Reynolds
+2364,Pat Frank
+2365,Kazu Kibuishi
+2366,Flannery O'Connor
+2367,Lisa Scottoline
+2368,Sister Souljah
+2369,Shunryu Suzuki
+2370,Han Kang
+2371,Deborah     Smith
+2372,Mark Harman
+2373,Regaip Minareci
+2374,Şerif Yeşilbucak
+2375,Sam Harris
+2376,Susane Colasanti
+2377,Connie Willis
+2378,Bryan Stevenson
+2379,Brian L. Weiss
+2380,Keith Ferrazzi
+2381,Melina Marchetta
+2382,Kimon Nicolaides
+2383,Mamie Harmon
+2384,Lorna Landvik
+2385,K.G. Campbell
+2386,Edward P. Jones
+2387,James     Baldwin
+2388,Yuu Watase
+2389,Marcel Proust
+2390,Simon Vance
+2391,Lydia Davis
+2392,Daniel H. Wilson
+2393,Sue Townsend
+2394,Mike Carey
+2395,Glenn Fabry
+2396,Chloe Neill
+2397,Naoki Higashida
+2398,K.A. Yoshida
+2399,Janette Oke
+2400,W.B. Yeats
+2401,Richard J. Finneran
+2402,Barbara Shook Hazen
+2403,Robert Lewis May
+2404,Richard Scarry
+2405,Frederik Pohl
+2406,Kerry Patterson
+2407,Joseph Grenny
+2408,Ron McMillan
+2409,Al Switzler
+2410,Thomas Cahill
+2411,Charlie Adlard
+2412,Cliff Rathburn
+2413,Ruth Reichl
+2414,William  Gibson
+2415,Thomas Hobbes
+2416,C.B. Macpherson
+2417,Sandra Brown
+2418,Sloane Crosley
+2419,Antonia Fraser
+2420,Michelle Magorian
+2421,Tabitha Suzuma
+2422,Rob Thomas
+2423,Jennifer Graham
+2424,Danny Sugerman
+2425,Jerry Hopkins
+2426,Marguerite Henry
+2427,Wesley Dennis
+2428,Haven Kimmel
+2429,Bruce Sterling
+2430,A.L. Singer
+2431,Guy Gavriel Kay
+2432,Nora Ephron
+2433,Brennan Manning
+2434,Michael W. Smith
+2435,Rich Mullins
+2436,Wilbur Smith
+2437,Naomi Klein
+2438,Rachel Willson-Broyles
+2439,Günter Grass
+2440,James Noel Smith
+2441,Edith Hamilton
+2442,Steele Savage
+2443,Anna Dewdney
+2444,Al Franken
+2445,Leah Remini
+2446,Rebecca Paley
+2447,Eric Shanower
+2448,Edith Hahn Beer
+2449,Susan Dworkin
+2450,Susan Sarandon
+2451,Julia Ormond
+2452,Rory Kennedy
+2453,Ree Drummond
+2454,Julie Kibler
+2455,Carrie Fisher
+2456,Ron Rash
+2457,Hampton Sides
+2458,Marisa de los Santos
+2459,Christopher Pike
+2460,Michael Dooling
+2461,E.L. Doctorow
+2462,David Weber
+2463,Ben Goldacre
+2464,Cherrie Lynn
+2465,Ai Yazawa
+2466,Joseph Delaney
+2467,Patrick  Arrasmith
+2468,Plum Sykes
+2469,Robert Cormier
+2470,Teddy Slater
+2471,Ric González
+2472,Michael Punke
+2473,Jon J. Muth
+2474,Mikal Gilmore
+2475,Clayton M. Christensen
+2476,Bill Langley
+2477,Foundation for Inner Peace
+2478,Wayne W. Dyer
+2479,Jack Weatherford
+2480,Theodore Dreiser
+2481,Andrea Hirata
+2482,Joanne Fluke
+2483,Mitchell Zuckoff
+2484,Sam Kean
+2485,Bill Dedman
+2486,Paul Clark Newell Jr.
+2487,Brother Lawrence
+2488,Bob Goff
+2489,Benjamin Graham
+2490,Jason Zweig
+2491,Warren Buffett
+2492,Blanche Fisher Wright
+2493,John Jowett
+2494,Anna Todd
+2495,Sarah Rees Brennan
+2496,Cassandra Jean
+2497,Jon Kabat-Zinn
+2498,Banana Yoshimoto
+2499,Megan Backus
+2500,Eric Van Lustbader
+2501,Judith McNaught
+2502,Mark Ford
+2503,Kevin J. Anderson
+2504,Brett Booth
+2505,Jean-Jacques Rousseau
+2506,Maurice Cranston
+2507,Ernesto Sabato
+2508,Alexander Hamilton
+2509,James Madison
+2510,John Jay
+2511,Philo-Publius
+2512,Clinton Rossiter
+2513,Charles R. Kessler
+2514,Julie Anne Peters
+2515,Sarah Blake
+2516,Orlagh Cassidy
+2517,Nic Sheff
+2518,Daniel O'Malley
+2519,Frank Beddor
+2520,Joyce Maynard
+2521,Ed Catmull
+2522,Amy Wallace
+2523,Frida Kahlo
+2524,Carlos Fuentes
+2525,Sarah M. Lowe
+2526,Michele Wrightson
+2527,Bob McCabe
+2528,Jeff Shaara
+2529,Michael Morpurgo
+2530,Chelsea Cain
+2531,Julianne Donaldson
+2532,Kathleen Tessaro
+2533,Tara Sivec
+2534,Gabrielle Hamilton
+2535,Lars Kepler
+2536,Ann Long
+2537,Piers Anthony
+2538,Tommy Lee
+2539,Vince Neil
+2540,Nikki Sixx
+2541,Neil Strauss
+2542,Mick Mars
+2543,Theo LeSieg
+2544,Roy McKie
+2545,Richard R. Lingeman
+2546,Brynne Stephens
+2547,Lela Dowling
+2548,Cynthia Martin
+2549,Jenny Nimmo
+2550,Jay Kristoff
+2551,Glen Cook
+2552,Susan Hill
+2553,John Lawrence
+2554,Barbara Robinson
+2555,Aimee Carter
+2556,Steven Johnson
+2557,Anna Carey
+2558,Susan Sontag
+2559,Mary McGarry Morris
+2560,Michio Kaku
+2561,Karen Cushman
+2562,Armistead Maupin
+2563,Victoria Hislop
+2564,Ian Rankin
+2565,Mircea Pricăjan
+2566,Marya Hornbacher
+2567,William  Davis
+2568,H.P. Lovecraft
+2569,August Derleth
+2570,Mary  Stewart
+2571,S.T. Joshi
+2572,Neale Donald Walsch
+2573,Felicia Day
+2574,Joss Whedon
+2575,Matt Fraction
+2576,David Aja
+2577,Javier Pulido
+2578,Matt Hollingsworth
+2579,Chris Eliopoulos
+2580,Alan Davis
+2581,Jim Lee
+2582,Scott Williams
+2583,Alex Sinclair
+2584,Enid Blyton
+2585,Larissa Ione
+2586,Robert Hughes
+2587,Ted Dekker
+2588,Adam Hochschild
+2589,David Ellis
+2590,Samantha van Leer
+2591,Kanoko Sakurakouji
+2592,JN Productions
+2593,Pancha Diaz
+2594,Erin Watt
+2595,Jen Frederick
+2596,Cynthia Holloway
+2597,Laurelin Paige
+2598,NaRae Lee
+2599,Lene Kaaberbøl
+2600,Agnete Friis
+2601,Christopher Gill
+2602,D.B.C. Pierre
+2603,Ntozake Shange
+2604,Jennifer Close
+2605,Stella Gibbons
+2606,Roz Chast
+2607,Rainer Metzger
+2608,Ingo F. Walther
+2609,Chris Guillebeau
+2610,Trevor Noah
+2611,Theodore Taylor
+2612,Justina Chen
+2613,Carol Shields
+2614,Beth Harbison
+2615,Peter Høeg
+2616,Tiina Nunnally
+2617,Julia Hoban
+2618,Hillary Rodham Clinton
+2619,Edmund de Waal
+2620,Al Perkins
+2621,Eric Gurney
+2622,Lissa Price
+2623,Juan Rulfo
+2624,Kelly Corrigan
+2625,Michael North
+2626,Heather Cocks
+2627,Jessica  Morgan
+2628,Robert Charles Wilson
+2629,Eugene O'Neill
+2630,Kohta Hirano
+2631,Duane Johnson
+2632,Noah Gordon
+2633,Scott Brick
+2634,Mark Teague
+2635,Miyamoto Musashi
+2636,Victor Harris
+2637,Irvin D. Yalom
+2638,Aristotle
+2639,J.A.K. Thomson
+2640,Jonathan Barnes
+2641,Hugh Tredennick
+2642,Kyle Idleman
+2643,William Blake
+2644,Stan Berenstain
+2645,Jan Berenstain
+2646,H.W. Janson
+2647,Anthony F. Janson
+2648,Yukiru Sugisaki
+2649,Karl Marlantes
+2650,Diana Sudyka
+2651,Jordan Belfort
+2652,Dietrich Bonhoeffer
+2653,Michelle Alexander
+2654,Knut Hamsun
+2655,George Egerton
+2656,Cristina Henriquez
+2657,Brian Azzarello
+2658,Lee Bermejo
+2659,Sergei Lukyanenko
+2660,Andrew Bromfield
+2661,Jenny Offill
+2662,Susan Meissner
+2663,Dalton Trumbo
+2664,Pierre Boulle
+2665,Xan Fielding
+2666,Belva Plain
+2667,Henry T. Blackaby
+2668,Claude V. King
+2669,Richard Blackaby
+2670,James Dickey
+2671,Katsura Hoshino
+2672,Mayumi Kobayashi
+2673,Ian Caldwell
+2674,Dustin Thomason
+2675,Bryan Konietzko
+2676,Michael Dante DiMartino
+2677,Dave Marshall
+2678,Rob Sheffield
+2679,Legs McNeil
+2680,Gillian McCain
+2681,Marybeth Mayhew Whalen
+2682,Sarah Weeks
+2683,Jim Carroll
+2684,Lew Wallace
+2685,Lionel Trilling
+2686,Lolly Winston
+2687,Gary Gianni
+2688,Madeline Sheehan
+2689,Pam Adams
+2690,Robert Bryndza
+2691,Georges Jeanty
+2692,Mirra Ginsburg
+2693,John Gardner
+2694,James Gleick
+2695,Kurt Busiek
+2696,Carolyn Mackler
+2697,Suzanne Young
+2698,Jennifer Echols
+2699,Philipp Meyer
+2700,Oliver Wyman
+2701,Bryn Greenwood
+2702,Melanie Acevedo
+2703,Brendan Reichs
+2704,Laura Schroff
+2705,Alex Tresniowski
+2706,Valerie Salembier
+2707,Rhoda Janzen
+2708,Ruud van der Rol
+2709,Rian Verhoeven
+2710,Tony Langham
+2711,Plym Peters
+2712,Gary Larson
+2713,Aaron Johnston
+2714,Pema Chödrön
+2715,Daisy Goodwin
+2716,Al Dempster
+2717,Milt Banta
+2718,Golden Books
+2719,Andy Goldsworthy
+2720,Denis Johnson
+2721,Steve Buccellato
+2722,Eddie Campbell
+2723,Pete Mullins
+2724,Katherine Neville
+2725,Jean Webster
+2726,Edith Pattou
+2727,James Strachey
+2728,Peter Gay
+2729,James Bowen
+2730,John Cassaday
+2731,Eric    Weiner
+2732,Tracy Brogan
+2733,Richard J. Foster
+2734,Muriel Spark
+2735,Megan McCafferty
+2736,Richard Peck
+2737,Ben Mezrich
+2738,Mariko Tamaki
+2739,Jillian Tamaki
+2740,Paul Harding
+2741,Penelope Ward
+2742,Alan Lightman
+2743,Christian Redl
+2744,Philip Dossick
+2745,Emanuela Guercetti
+2746,Michelle-Irène Brudny
+2747,Norman Dietz
+2748,Donald Fanger
+2749,coderati
+2750,Boris de Schlœzer
+2751,Andrew Williamson
+2752,Amy Harmon
+2753,Vikas Swarup
+2754,Donald J. Sobol
+2755,C.J. Sansom
+2756,Lisi Harrison
+2757,Elizabeth Kolbert
+2758,Ben Fountain
+2759,Lian Hearn
+2760,Ronald H. Balson
+2761,Dan John Miller
+2762,Iris Johansen
+2763,Rachael Ray
+2764,James L. Swanson
+2765,Mark  Edwards
+2766,Michelle Moran
+2767,David McRaney
+2768,Sara Donati
+2769,Aeschylus
+2770,William Bedell Stanford
+2771,Ildefonso Falcones
+2772,The Church of Jesus Christ of Latter-day Saints
+2773,Rory Albanese
+2774,Kevin Bleyer
+2775,Wyatt Cenac
+2776,Hallie Haglund
+2777,Elliott Kalan
+2778,Josh Lieb
+2779,Sam Means
+2780,Jo Miller
+2781,John Oliver
+2782,Daniel Radosh
+2783,Rachel Vincent
+2784,Brodi Ashton
+2785,G. Norman Lippert
+2786,Brother Andrew
+2787,J. Courtney Sullivan
+2788,Meg Rosoff
+2789,Dawn J. Ranck
+2790,Phyllis Pellman Good
+2791,Lili St. Crow
+2792,Lilith Saintcrow
+2793,Malika Oufkir
+2794,Michèle Fitoussi
+2795,Steve McNiven
+2796,Dexter Vines
+2797,Morry Hollowell
+2798,Kim Carpenter
+2799,John R. Perry
+2800,Krickitt Carpenter
+2801,Megan Miranda
+2802,Mercer Mayer
+2803,Inga Moore
+2804,Nathan Fairbairn
+2805,Tijan
+2806,Jenő Barcsay
+2807,John Saul
+2808,Jean Sasson
+2809,Joseph Murphy
+2810,Ian McMahan
+2811,Esther Forbes
+2812,Lynd Ward
+2813,Ernesto Che Guevara
+2814,Aleida Guevara March
+2815,N.K. Jemisin
+2816,Roberto Bolaño
+2817,Natasha Wimmer
+2818,Stefan Zweig
+2819,Joel Rotenberg
+2820,Hans Hausmann
+2821,Dirk Muller
+2822,Willy Trenk-Trebitsch
+2823,Mario Adorf
+2824,Gert Westphal
+2825,Justine Korman Fontes
+2826,Don Williams
+2827,Jeanne Birdsall
+2828,Sally Bedell Smith
+2829,Charlotte Barslund
+2830,John Layman
+2831,Rob Guillory
+2832,Arkady Strugatsky
+2833,Boris Strugatsky
+2834,Antonina W. Bouis
+2835,Theodore Sturgeon
+2836,Aram Saroyan
+2837,P.G. Wodehouse
+2838,Amanda Palmer
+2839,Chris   Smith
+2840,Christopher Lee
+2841,Richard Taylor
+2842,Elizabeth  George
+2843,Arturo Pérez-Reverte
+2844,Sonia Soto
+2845,Paul O. Zelinsky
+2846,Douglas Coupland
+2847,Viet Thanh Nguyen
+2848,Joanna Wylde
+2849,Mary O'Hara
+2850,Dave Blossom
+2851,Mirjana Valent
+2852,William Archer
+2853,Caroline Myss
+2854,Beatriz Williams
+2855,Gary D. Schmidt
+2856,Judy Schachner
+2857,Brian Tracy
+2858,Sandra Boynton
+2859,Wallace D. Wattles
+2860,A. Manette Ansay
+2861,David Brin
+2862,Shelly Crane
+2863,Robert   Harris
+2864,Bertrand Russell
+2865,Nigella Lawson
+2866,Thomas Malory
+2867,Keith Baines
+2868,Cupcake Brown
+2869,Kate Douglas Wiggin
+2870,Anton Chekhov
+2871,S.C. Gwynne
+2872,Karen Kingsbury
+2873,Gary Smalley
+2874,Jennifer Donnelly
+2875,Dorothy L. Sayers
+2876,Robert Sabuda
+2877,Ross King
+2878,Noel Streatfeild
+2879,Diane Goode
+2880,Harry Gregson-Williams
+2881,Carolyn Brown
+2882,E.E. Cummings
+2883,Sara Raasch
+2884,Matthew  Thomas
+2885,Mary Pipher
+2886,Kate Brian
+2887,Russell Hoban
+2888,Lillian Hoban
+2889,Max Barry
+2890,Donna Murphy
+2891,Cece Bell
+2892,David Lasky
+2893,Jude Deveraux
+2894,Jonathan Maberry
+2895,G.M.A. Grube
+2896,John M. Cooper
+2897,Charles R. Cross
+2898,Thucydides
+2899,Moses I. Finley
+2900,George Stade
+2901,Richard Fusco
+2902,Richard Kadrey
+2903,John Hart
+2904,Donald A. Yates
+2905,James E. Irby
+2906,André Maurois
+2907,Tim Harford
+2908,Drew Daywalt
+2909,Oliver Jeffers
+2910,Katie J. Davis
+2911,Beth Clark
+2912,Kathleen Kent
+2913,Thomas Mann
+2914,Patricia Reilly Giff
+2915,Heather Brewer
+2916,Barry Schwartz
+2917,Annette Curtis Klause
+2918,Janet Switzer
+2919,Alexander Osterwalder
+2920,Yves Pigneur
+2921,Stephen Greenblatt
+2922,Margaret George
+2923,Norman Doidge
+2924,Barry Lyga
+2925,J. Ryan Stradal
+2926,Ann McGovern
+2927,Winslow Pinney Pels
+2928,Winslow Pinn
+2929,Ey Pels
+2930,Alaa Al Aswany
+2931,علاء الأسواني
+2932,Brian  McClellan
+2933,Koren Zailckas
+2934,Bree Despain
+2935,Bill Buford
+2936,Clarissa Pinkola Estés
+2937,Donald O. Clifton
+2938,Chris Anderson
+2939,Adolf Hitler
+2940,Aleatha Romig
+2941,Sean Covey
+2942,Tom Angleberger
+2943,Thanhha Lai
+2944,Jude Fisher
+2945,Guy Kawasaki
+2946,Wes  Moore
+2947,Tavis Smiley
+2948,Ariana Franklin
+2949,武内 直子
+2950,Katherine Streeter
+2951,Ruth Stiles Gannett
+2952,Greg Iles
+2953,Jay McInerney
+2954,Syd Hoff
+2955,Giovanni Boccaccio
+2956,G.H. McWilliam
+2957,Alice Munro
+2958,Eileen Christelow
+2959,Andrew Hurley
+2960,Rachel Van Dyken
+2961,Lilian Jackson Braun
+2962,Nyrae Dawn
+2963,Haley Riordan
+2964,Courtney Cole
+2965,Neil Patrick Harris
+2966,Antony Hare
+2967,Josh McDowell
+2968,Cherie Priest
+2969,Rita Mae Brown
+2970,Marianne Williamson
+2971,Charles Portis
+2972,Susan  Jeffers
+2973,Matthew Dicks
+2974,Paul Birkbeck
+2975,Susan Crandall
+2976,Brian Staveley
+2977,Sally Green
+2978,Nikos Kazantzakis
+2979,Νίκος Καζαντζάκης
+2980,William H. Armstrong
+2981,James Barkley
+2982,Lawrence M. Krauss
+2983,Slash
+2984,Anthony Bozza
+2985,Hazel E. Barnes
+2986,Mary Warnock
+2987,Richard Eyre
+2988,Rachel Carson
+2989,Linda Lear
+2990,Edward O. Wilson
+2991,Holly Madison
+2992,Nadia Hashimi
+2993,Keith Thompson
+2994,Martha Stout
+2995,Goran Sudžuka
+2996,Charles Belfoure
+2997,Morgan Rhodes
+2998,Esther Hicks
+2999,Jerry Hicks
+3000,Henry Fielding
+3001,Thomas Keymer
+3002,Alice Wakely
+3003,Sherwood Anderson
+3004,Matthew Inman
+3005,The Oatmeal
+3006,Ted Goossen
+3007,Diana L. Paxson
+3008,Per Petterson
+3009,Anne Born
+3010,Doug Moench
+3011,Jim Aparo
+3012,Norm Breyfogle
+3013,Graham Nolan
+3014,Jim Balent
+3015,Brad Thor
+3016,Willem Dafoe
+3017,John Fante
+3018,Rick Bragg
+3019,Leigh Nichols
+3020,Stephen Coonts
+3021,Enid Bagnold
+3022,Richard Branson
+3023,Aristophanes
+3024,Sarah Ruden
+3025,Peter Clines
+3026,Scott Jurek
+3027,Steve Friedman
+3028,Brett Matthews
+3029,Will Conrad
+3030,T.C. Boyle
+3031,Eugene B. Sledge
+3032,Paul Fussell
+3033,Eleanor Estes
+3034,Louis Slobodkin
+3035,Meredith Wild
+3036,Kass Morgan
+3037,Paul Chadwick
+3038,Karma Wilson
+3039,Jane Chapman
+3040,Gary Chalk
+3041,Alexander Theroux
+3042,Lionel Abel
+3043,منى المرشود
+3044,Robert S. Levine
+3045,Glennon Doyle Melton
+3046,Richard Paul Evans
+3047,W.E.B. Du Bois
+3048,Donald B. Gibson
+3049,Monica W. Elbert
+3050,Hannah  Green
+3051,Joanne Greenberg
+3052,Shonda Rhimes
+3053,Marguerite Duras
+3054,Barbara Bray
+3055,Maxine Hong Kingston
+3056,Stephanie Danler
+3057,Edward Bloor
+3058,Danny De Vito
+3059,Bryan Burrough
+3060,John Helyar
+3061,David Fishelson
+3062,Aaron Leichter
+3063,Rysa Walker
+3064,Catherynne M. Valente
+3065,Ana Juan
+3066,Denise Grover Swank
+3067,Marshall Karp
+3068,Timur Vermes
+3069,Chris Pavone
+3070,Richard Winston
+3071,Clara Winston
+3072,Theodore Ziolkowski
+3073,Kevin Powers
+3074,Gerald Durrell
+3075,Helma Lapiņa
+3076,Tawni O'Dell
+3077,Robin A.H. Waterfield
+3078,Quinn Loftis
+3079,Harry Bliss
+3080,Emily Snow
+3081,Claire LaZebnik
+3082,Richard Condon
+3083,Shane Claiborne
+3084,John Medina
+3085,Richard C. Morais
+3086,Lincoln Peirce
+3087,Tim Burton
+3088,Edwidge Danticat
+3089,Louis-Ferdinand Céline
+3090,William T. Vollmann
+3091,Matt Haig
+3092,Essam Youssef
+3093,Shaunti Feldhahn
+3094,Keith Szarabajka
+3095,Lynsay Sands
+3096,Matthew Reilly
+3097,Adam Smith
+3098,Richard Ford
+3099,Antony Beevor
+3100,Kyousuke Motomi
+3101,Beryl Markham
+3102,Steven Galloway
+3103,Betty White
+3104,René Descartes
+3105,Donald A. Cress
+3106,James Surowiecki
+3107,James Herbert
+3108,Jason Winters
+3109,Marilyn Manson
+3110,BookRags
+3111,Bernard Waber
+3112,سمانه پرهیزکاری
+3113,Rob Bell
+3114,Edward Said
+3115,Beverly  Lewis
+3116,Anne Bishop
+3117,Nicholas Meyer
+3118,Jonathan Harr
+3119,Sonia Sotomayor
+3120,Immanuel Kant
+3121,Paul Guyer
+3122,Allen W. Wood
+3123,Rien Poortvliet
+3124,Wil Huygen
+3125,Hester Browne
+3126,John Stuart Mill
+3127,Alan Cumming
+3128,D.M. Pulley
+3129,Jill Shalvis
+3130,Rebecca Housel
+3131,J. Jeremy Wisnewski
+3132,William Irwin
+3133,Eric Berne
+3134,Alexandre Dumas fils
+3135,David Coward
+3136,Rachel Hauck
+3137,Stephen C. Lundin
+3138,Harry Paul
+3139,John Christensen
+3140,Vi Keeland
+3141,Philip José Farmer
+3142,Mark Helprin
+3143,Susan Ericksen
+3144,Thomas Paine
+3145,Adeline Yen Mah
+3146,Michel Houellebecq
+3147,Frank Wynne
+3148,Roy Thomas
+3149,Mark D. Beazley
+3150,Dav Pilkey
+3151,Paul Tough
+3152,Scott B. Smith
+3153,Michael Blake
+3154,Ellis Peters
+3155,Giorgio Vasari
+3156,Julia Conway Bondanella
+3157,Peter Bondanella
+3158,Dmitry Glukhovsky
+3159,M. David Drevs
+3160,Christos Tsiolkas
+3161,Robert Henri
+3162,Forbes Watson
+3163,Margery A. Ryerson
+3164,Marcus Sakey
+3165,Camille Pagán
+3166,Caroline Preston
+3167,Myla Goldberg
+3168,Ram Dass
+3169,Richard Alpert
+3170,Conn Iggulden
+3171,Brad Stone
+3172,Brittainy C. Cherry
+3173,Heidi McLaughlin
+3174,Ashwin Sanghi
+3175,Norman Mailer
+3176,James M. McPherson
+3177,Michael Teitelbaum
+3178,Sue DiCicco
+3179,Rob Buyea
+3180,Lindsey Kelk
+3181,Beth Fantaskey
+3182,Larry Bossidy
+3183,Ram Charan
+3184,Charles Burck
+3185,Caitlin Doughty
+3186,Christopher Golden
+3187,Simon Wood
+3188,Grace Lin
+3189,Arthur Ransome
+3190,Mary Kay Andrews
+3191,S.K. Tremayne
+3192,Michael Moss
+3193,Edward Eager
+3194,N.M. Bodecker
+3195,Steve Hockensmith
+3196,Patrick Arrasmith
+3197,Helene Hanff
+3198,Thich Nhat Hanh
+3199,Arnold Kotler
+3200,Anna Kendrick
+3201,Robert Masello
+3202,Jim Starlin
+3203,Mike DeCarlo
+3204,Lisa Lutz
+3205,James E. Talmage
+3206,Don Ferguson
+3207,Lucasta Miller
+3208,collaborative
+3209,Jessica Cox
+3210,Paul Beatty
+3211,Jenna Miscavige Hill
+3212,Lisa Pulitzer
+3213,James J. Helm
+3214,Penn Jillette
+3215,Diane Muldrow
+3216,J.P. Miller
+3217,John Heilemann
+3218,Mark Halperin
+3219,Joni Eareckson Tada
+3220,Joe Musser
+3221,Shakti Gawain
+3222,Anya Seton
+3223,Marina Lewycka
+3224,René Goscinny
+3225,Jean-Jacques Sempé
+3226,Harold G. Moore
+3227,Joseph L. Galloway
+3228,Mike Lupica
+3229,Tk
+3230,Debbie Macomber
+3231,Jun Mochizuki
+3232,望月淳
+3233,Kathryn Erskine
+3234,أحمد حلمي
+3235,Joshua Harris
+3236,Zilpha Keatley Snyder
+3237,Kaye Gibbons
+3238,Nahum N. Glatzer
+3239,Tania Stern
+3240,Ernst Kaiser
+3241,Eithne Wilkins
+3242,Isa Chandra Moskowitz
+3243,Terry Hope Romero
+3244,Sabahattin Ali
+3245,Charles M. Sheldon
+3246,Elissa Wall
+3247,Ed Brubaker
+3248,Doug Mahnke
+3249,Patrick Zircher
+3250,Aaron Sowd
+3251,Steve Bird
+3252,Ben Horowitz
+3253,Russell Brand
+3254,Simon Garfield
+3255,R.D. Ronald
+3256,John Katzenbach
+3257,Del Roy
+3258,Kevin    Wilson
+3259,Chris Gardner
+3260,Karl Ove Knausgård
+3261,Tom    Murphy
+3262,Wendy Mass
+3263,Grant Naylor
+3264,G.K. Chesterton
+3265,Jane O'Connor
+3266,Robin Preiss Glasser
+3267,Chris Riddell
+3268,Dee Henderson
+3269,Tobias Wolff
+3270,Molière
+3271,Martin Sorrell
+3272,Kazune Kawahara
+3273,David D. Burns
+3274,Melody Beattie
+3275,Ivan Goncharov
+3276,Stephen Pearl
+3277,Galya Diment
+3278,Po Bronson
+3279,Ashley Merryman
+3280,Janny Wurts
+3281,Richard Thomas
+3282,Chris Ware
+3283,Matt Ridley
+3284,Phil Klay
+3285,James M. Cain
+3286,Robert Kurson
+3287,Clare Vanderpool
+3288,Amitav Ghosh
+3289,Jessica Anthony
+3290,Rodrigo Corral
+3291,Naguib Mahfouz
+3292,نجيب محفوظ
+3293,Rachel Simon
+3294,Allen Say
+3295,Robert Silverberg
+3296,Melinda Long
+3297,Linda Howard
+3298,Mira Lyn Kelly
+3299,Linwood Barclay
+3300,Katherine Hannigan
+3301,Aldo Leopold
+3302,Eric Knight
+3303,Marguerite Kirmse
+3304,T. Colin Campbell
+3305,Thomas M. Campbell II
+3306,Julia Donaldson
+3307,Axel Scheffler
+3308,Sui Ishida
+3309,石田 スイ
+3310,Cressida Cowell
+3311,Lauren Conrad
+3312,Paul Bowles
+3313,Lily Koppel
+3314,Frank B. Gilbreth Jr.
+3315,Ernestine Gilbreth Carey
+3316,Mario Spezi
+3317,Daniel Woodrell
+3318,Jessica Seinfeld
+3319,Paul Kidby
+3320,Philip Gourevitch
+3321,Jonathan Cahn
+3322,L.A. Weatherly
+3323,Bryan J.L. Glass
+3324,Tim Seeley
+3325,Hugo Petrus
+3326,Julio Cortázar
+3327,Eric Clapton
+3328,Ted Chiang
+3329,Mario Vargas Llosa
+3330,Heidi W. Durrow
+3331,Habiburrahman El-Shirazy
+3332,Chris Grabenstein
+3333,David Wiesner
+3334,Mercedes Lackey
+3335,Courtney Allison Moulton
+3336,Marjorie Kinnan Rawlings
+3337,Ozzy Osbourne
+3338,Chris Ayres
+3339,J. Maarten Troost
+3340,Bill Clegg
+3341,Elisabeth Kübler-Ross
+3342,Goran Parlov
+3343,Jesmyn Ward
+3344,Kristen Callihan
+3345,Natasha Preston
+3346,Matt de la Pena
+3347,Kelly Link
+3348,Myra McEntire
+3349,Scott  Meyer
+3350,Émile Zola
+3351,Roger Pearson
+3352,Jacqueline Kelly
+3353,Katie Alender
+3354,Danny Gregory
+3355,Michel Foucault
+3356,Alan Sheridan
+3357,Thomas Mathiesen
+3358,Walter Seitter
+3359,Drago Braco Rotar
+3360,Arina Tanemura
+3361,Amy A. Bartol
+3362,Joe McGinniss
+3363,Sudhir Venkatesh
+3364,Michael Avon Oeming
+3365,Ryan Stegman
+3366,Laline Paull
+3367,Elizabeth George
+3368,Ann Leary
+3369,Rudolfo Anaya
+3370,Alessandro Baricco
+3371,Archibald Colquhoun
+3372,Belle Aurora
+3373,Jillian Dodd
+3374,Kate Alcott
+3375,Ken Grimwood
+3376,David Eagleman
+3377,Neil deGrasse Tyson
+3378,Paul Zindel
+3379,Kerrelyn Sparks
+3380,Robert Muchamore
+3381,Sarah Simblet
+3382,Simon Singh
+3383,Aurora Rose Reynolds
+3384,Angela Carter
+3385,Simon Schama
+3386,Michelle Knight
+3387,Michelle Burford
+3388,Jasmine Warga
+3389,Kim Gordon
+3390,D.C. Talk
+3391,The Voice of the Martyrs
+3392,Brunonia Barry
+3393,Travis Moore
+3394,Michael Halbleib
+3395,Anchee Min
+3396,H.M. Ward
+3397,George MacDonald
+3398,Arthur Hughes
+3399,Sönmez Güven
+3400,David Thomson
+3401,A.S. King
+3402,Simone de Beauvoir
+3403,H.M. Parshley
+3404,Deirdre Bair
+3405,Grace Ellis
+3406,Shannon Waters
+3407,Shannon Watters
+3408,Brooke A. Allen
+3409,Faith Hicks
+3410,Kat Leyh
+3411,Brooke Allen
+3412,Carolyn Nowak
+3413,Carey Pietsch
+3414,Elaine N. Aron
+3415,Chitra Banerjee Divakaruni
+3416,H.W. Brands
+3417,Yoshihiro Togashi
+3418,冨樫 義博
+3419,Ned Rust
+3420,Lucy Grealy
+3421,Kingsley Amis
+3422,David Lodge
+3423,Jeff Hobbs
+3424,Li Cunxin
+3425,C.G. Jung
+3426,Aniela Jaffé
+3427,ياسر حارب
+3428,Suzanne Rappaport
+3429,Founding Fathers
+3430,Gilles Néret
+3431,Malcolm Lowry
+3432,Rachel Abbott
+3433,Mary Pope Osborne
+3434,Salvatore Murdocca
+3435,Kate Beaton
+3436,Ann Packer
+3437,Sogyal Rinpoche
+3438,Andrew Harvey
+3439,Pat Barker
+3440,Michael J. Fox
+3441,John Joseph Adams
+3442,Robert J. Sawyer
+3443,Michael Moorcock
+3444,Sharyn McCrumb
+3445,Barbara Hambly
+3446,Tanith Lee
+3447,Rob Rogers
+3448,Dominic Green
+3449,Barbara Roden
+3450,Peter Tremayne
+3451,Tim Lebbon
+3452,Bradley H. Sinor
+3453,Edward D. Hoch
+3454,Vonda N. McIntyre
+3455,Darrell Schweitzer
+3456,Mary Robinette Kowal
+3457,H.Paul Jeffers
+3458,Geoffrey A. Landis
+3459,Amy Myers
+3460,Tony Pi
+3461,Chris Roberson
+3462,Mark Valentine
+3463,Gigi Levangie Grazer
+3464,Kıvanç Güney
+3465,Sinclair Lewis
+3466,John Rocco
+3467,Catherine Gilbert Murdock
+3468,Erika Swyler
+3469,Frederick Franck
+3470,Kristen Britain
+3471,Helen Oyeyemi
+3472,David  Brooks
+3473,Thomas S. Kuhn
+3474,Andrea Levy
+3475,Peter M. Senge
+3476,Arthur Koestler
+3477,Daphne Hardy
+3478,Jaci Burton
+3479,Jack Campbell
+3480,Lois McMaster Bujold
+3481,Elizabeth Flock
+3482,Malinda Lo
+3483,Diane Arbus
+3484,Stan Grossfeld
+3485,Doon Arbus
+3486,Marvin Israel
+3487,Leo Lionni
+3488,Camron Wright
+3489,Harvey Karp
+3490,Nelson Hobbs
+3491,Dee Lestari
+3492,Dallas Hartwig
+3493,Melissa Hartwig
+3494,Ted Kerasote
+3495,K.E. Semmel
+3496,Elizabeth Chandler
+3497,Marshall Goldsmith
+3498,Mark Reiter
+3499,Kwame Alexander
+3500,Alan Hollinghurst
+3501,Peter F. Drucker
+3502,Kieron Gillen
+3503,Jamie McKelvie
+3504,Matt Wilson
+3505,Clayton Cowles
+3506,Tetsuko Kuroyanagi
+3507,Chihiro Iwasaki
+3508,Dorothy Britton
+3509,Roger Lowenstein
+3510,Natalie Goldberg
+3511,Liza Marklund
+3512,Julietta Suzuki
+3513,Aron Ralston
+3514,David Gemmell
+3515,Sheila Turnage
+3516,Avery Monsen
+3517,Jory John
+3518,Johnny Cash
+3519,Patrick   Carr
+3520,Isak Dinesen
+3521,Karen Blixen
+3522,Robert Crais
+3523,Marieke Nijkamp
+3524,Steven Pinker
+3525,Cynthia Marshall
+3526,Zane
+3527,Kristen Simmons
+3528,Randy Shilts
+3529,William Greider
+3530,Brigitte Sire
+3531,Gilbert Sorrentino
+3532,Jordan Sonnenblick
+3533,John Banville
+3534,L.E. Modesitt Jr.
+3535,Ben H. Winters
+3536,George R. Stewart
+3537,Thea Harrison
+3538,Diane Mowat
+3539,W.W. Jacobs
+3540,Jerry Bridges
+3541,Foster W. Cline
+3542,Jim Fay
+3543,Anne Rivers Siddons
+3544,Eric S. Nylund
+3545,Frank De Felitta
+3546,Nathan  Hill
+3547,J. Sheridan Le Fanu
+3548,K.A. Linde
+3549,Craig Ferguson
+3550,Sarah MacLean
+3551,Charlotte Rogan
+3552,Henryk Sienkiewicz
+3553,W.S. Kuniczak
+3554,Amy Ewing
+3555,Chris d'Lacey
+3556,Deborah Guarino
+3557,Steven Kellogg
+3558,Jacob Tomsky
+3559,Tony Horwitz
+3560,Robert Descharnes
+3561,Laura Dave
+3562,Lori Lansens
+3563,Wiley Cash
+3564,Ann M. Martin
+3565,Roland Smith
+3566,Sheri  Fink
+3567,Guy de Maupassant
+3568,Norman Maclean
+3569,María Dueñas
+3570,Daniel Hahn
+3571,Kristan Higgins
+3572,Deborah Blum
+3573,Elizabeth Scott
+3574,Ananda Maitreya
+3575,Balangoda Ananda Maitreya Maitreya
+3576,Elisabeth Elliot
+3577,خالد الخميسي
+3578,Khaled Al Khamissi
+3579,Gail Tsukiyama
+3580,Sally   Thorne
+3581,Julia Heaberlin
+3582,Penny Reid
+3583,Akira Amano
+3584,Frances E. Wall
+3585,Alton Brown
+3586,Amy Tintera
+3587,Carrie Brownstein
+3588,Pearl Cleage
+3589,The Arbinger Institute
+3590,Gentry Lee
+3591,Jock
+3592,Francesco Francavilla
+3593,Jared K. Fletcher
+3594,Sal Cipriano
+3595,David   Baron
+3596,Laural Merlington
+3597,James Cameron
+3598,Paula Brackston
+3599,Katarina Bivald
+3600,Alice Menzies
+3601,Christian Lander
+3602,Heather Dixon
+3603,Rachel Dratch
+3604,Willy Lindwer
+3605,Deborah Rodriguez
+3606,محمد السالم
+3607,Ben Mikaelsen
+3608,Rachel Kushner
+3609,Deborah Feldman
+3610,Gary Vaynerchuk
+3611,Lloyd C. Douglas
+3612,Ellen Titlebaum
+3613,Anton DiSclafani
+3614,Gavin de Becker
+3615,Willard F. Harley Jr.
+3616,Kelly Creagh
+3617,Sadegh Hedayat
+3618,D.P. Costello
+3619,Eric Litwin
+3620,James Dean
+3621,Simon  Jones
+3622,R.L. Stine
+3623,Melinda Haynes
+3624,Danielle Steel
+3625,Maura McEvoy
+3626,Fisher Amelie
+3627,Allison Pearson
+3628,Becky  Chambers
+3629,Jennifer Lynn Barnes
+3630,Carol Tavris
+3631,Elliot Aronson
+3632,T.R. Ragan
+3633,Gina Mayer
+3634,Jill Bolte Taylor
+3635,Iain Pears
+3636,Donny Dhirgantoro
+3637,Geoffrey A. Moore
+3638,Regis McKenna
+3639,Peach-Pit
+3640,Neil Shubin
+3641,Bob Ong
+3642,Linda Asher
+3643,Loung Ung
+3644,Owen  West
+3645,Stephen M.R. Covey
+3646,Betty Mahmoody
+3647,Joseph Kesselring
+3648,Darcie Chan
+3649,Jon Lee Anderson
+3650,Verna Aardema
+3651,Leo Dillon
+3652,Diane Dillon
+3653,Rebecca Solnit
+3654,Alfred Uhry
+3655,منى الخميسي
+3656,Allan Pease
+3657,Barbara Pease
+3658,Farley Mowat
+3659,Merlin Holland
+3660,Cook's Illustrated Magazine
+3661,John Burgoyne
+3662,Carl Tremblay
+3663,Laura C. Schlessinger
+3664,Fábio Moon
+3665,Gabriel Bá
+3666,Sean Konot
+3667,Cherise Sinclair
+3668,Brit Bennett
+3669,Masha
+3670,Marie Simchow Stern
+3671,Taylor Jenkins Reid
+3672,David Timson
+3673,Larry Correia
+3674,Peter Snejbjerg
+3675,Christopher Isherwood
+3676,A. Meredith Walters
+3677,Eliza Wheeler
+3678,Joseph Fink
+3679,Jeffrey Cranor
+3680,Julie   Murphy
+3681,Gina L. Maxwell
+3682,Eve Ensler
+3683,Gloria Steinem
+3684,Barbara Delinsky
+3685,Edmund White
+3686,Susan Mallery
+3687,Ronald A. Beers
+3688,Sylvain Neuvel
+3689,Barron Storey
+3690,Bill Sienkiewicz
+3691,Milo Manara
+3692,Miguelanxo Prado
+3693,Olivia Goldsmith
+3694,Maggie O'Farrell
+3695,Joanna Trollope
+3696,Hugh Osborne
+3697,Yōko Ogawa
+3698,Stephen Snyder
+3699,Niall Ferguson
+3700,Robert M. Durling
+3701,C.J. Bott
+3702,Denise Kiernan
+3703,Ed Gorman
+3704,John Bedford Lloyd
+3705,Mark Dunn
+3706,Paul Tremblay
+3707,Anne McLean
+3708,Rita Williams-Garcia
+3709,Jason F. Wright
+3710,Blue Balliett
+3711,George Beard
+3712,Harold Hutchins
+3713,Tasha Tudor
+3714,Paulo Freire
+3715,Myra Bergman Ramos
+3716,Donaldo Macedo
+3717,Richard Shaull
+3718,Ian Doescher
+3719,Brad Meltzer
+3720,Rags Morales
+3721,Michael Bair
+3722,Seth
+3723,Aaron Ehasz
+3724,Alison Wilgus
+3725,Amy Kim Ganter
+3726,Brian Ralph
+3727,Corey Lewis
+3728,Dave Roman
+3729,Elsa Garagarza
+3730,Ethan Spaulding
+3731,Frank Pittarese
+3732,J. Torres
+3733,Joaquim Dos Santos
+3734,Johane Matte
+3735,John O'Bryan
+3736,Joshua Hamilton
+3737,Justin Ridge
+3738,Kaite Mattila
+3739,May Chan
+3740,Rawles Marie Lumumba
+3741,Reagan Lodge
+3742,Tim Hedrick
+3743,Tom McWeeney
+3744,Catherine McKenzie
+3745,Margaret Sidney
+3746,Jessica Day George
+3747,Jim Bouton
+3748,Harriet Lerner
+3749,Burton G. Malkiel
+3750,Kelly Elliott
+3751,Julie Klassen
+3752,Michelle A. Valentine
+3753,Claire Huchet Bishop
+3754,C.S. Pacat
+3755,David Frankland
+3756,Paul Murray
+3757,Jessica Shirvington
+3758,Tony Kushner
+3759,Dorothy Koomson
+3760,John Keats
+3761,Joseph Boyden
+3762,Frances Wall
+3763,Khushwant Singh
+3764,Craig Silvey
+3765,Michael A. Singer
+3766,Marlon James
+3767,Nina LaCour
+3768,Jami Attenberg
+3769,Thomas Piketty
+3770,Arthur Goldhammer
+3771,Kay Thompson
+3772,Hilary Knight
+3773,Peter Carey
+3774,Elmore Leonard
+3775,Nathanael West
+3776,Alfred Kazin
+3777,Keri Arthur
+3778,John Darnielle
+3779,Richard DiLallo
+3780,Ori Brafman
+3781,Rom Brafman
+3782,Iris Chang
+3783,Jerry A. Coyne
+3784,Sarah Jane Hails
+3785,Jen Sincero
+3786,Jill Mansell
+3787,Nicky Charles
+3788,Kurtis J. Wiebe
+3789,Roc Upchurch
+3790,Edan Lepucki
+3791,Chuck Wendig
+3792,Jennifer Chiaverini
+3793,Safiy al-Rahman al-Mubarakfuri
+3794,Sarah McCoy
+3795,Trina Schart Hyman
+3796,Johann Grimm
+3797,Martin Pistorius
+3798,Megan Lloyd Davies
+3799,Greg McKeown
+3800,Lisa Renee Jones
+3801,L.A. Fiore
+3802,Sandi Lynn
+3803,Dorothy Kunhardt
+3804,Maria Simpson
+3805,Dian Fossey
+3806,Jeffery Hudson
+3807,Adelle Waldman
+3808,Matthew Norman
+3809,Linda Castillo
+3810,Michael Frayn
+3811,Cornelius Ryan
+3812,C.J. Redwine
+3813,Mildred Benson
+3814,Taylor Caldwell
+3815,Mariana Zapata
+3816,Joseph Wambaugh
+3817,Kelly McGonigal
+3818,A. Michael Matin
+3819,Paul  Edwards
+3820,Alain de Botton
+3821,Heinrich Böll
+3822,محمد اسماعیل‌زاده
+3823,Laura McHugh
+3824,Richard Wilhelm
+3825,Cary F. Baynes
+3826,John Buchan
+3827,Peter Watts
+3828,Nick Offerman
+3829,Rafael Albuquerque
+3830,Alexis de Tocqueville
+3831,Isaac Kramnick
+3832,Gerald Bevan
+3833,Erica Bauermeister
+3834,Roddy Doyle
+3835,Martin Amis
+3836,Chris Ryall
+3837,Brian Herbert
+3838,Joseph O'Neill
+3839,Alan Bennett
+3840,بهرام مقدادی
+3841,Steve Niles
+3842,Ben Templesmith
+3843,Youssef Ziedan
+3844,Titus Lucretius Carus
+3845,Omar Khayyám
+3846,Baruch Spinoza
+3847,David Hume
+3848,James Boswell
+3849,Leslie Stephen
+3850,Anatole France
+3851,Emma Goldman
+3852,Carl Van Doren
+3853,H.L. Mencken
+3854,Albert Einstein
+3855,John Betjeman
+3856,Chapman Cohen
+3857,Philip Larkin
+3858,John Leslie Mackie
+3859,Michael Shermer
+3860,A.J. Ayer
+3861,Daniel C. Dennett
+3862,Charles Templeton
+3863,Victor J. Stenger
+3864,Elizabeth S.  Anderson
+3865,Steven Weinberg
+3866,Ibn Warraq
+3867,A.C. Grayling
+3868,Fritjof Capra
+3869,Kathryn Croft
+3870,Elizabeth Eulberg
+3871,Renée Knight
+3872,Richard Dixon
+3873,Hiroyuki Takei
+3874,George Sher
+3875,Andrew  Smith
+3876,Jack Finney
+3877,Melvin Burgess
+3878,Keigo Higashino
+3879,Alexander O. Smith
+3880,Niko Henrichon
+3881,Jenny McCarthy
+3882,William Zinsser
+3883,Thomas A. Harris
+3884,Jane Werner Watson
+3885,Corinne Malvern
+3886,S.A. Bodeen
+3887,Boris Vian
+3888,Kimberly Lauren
+3889,Martin Heidegger
+3890,Jonathan Kozol
+3891,Charlie Higson
+3892,Kenneth Oppel
+3893,Thomas Tryon
+3894,Colin Meloy
+3895,Daniel Tammet
+3896,Conor Grennan
+3897,Kaui Hart Hemmings
+3898,Natsumi Ando
+3899,Miyuki Kobayashi
+3900,Faith Hunter
+3901,Mark T. Sullivan
+3902,Craig Johnson
+3903,Sherwood Smith
+3904,Victoria Kann
+3905,Elizabeth Kann
+3906,Ilan Stavans
+3907,Ilsa J. Bick
+3908,Robert William Chapman
+3909,Tillie Cole
+3910,Julee Rosso
+3911,Sheila Lukins
+3912,Michael McLaughlin
+3913,Keri Hulme
+3914,Michelle Paver
+3915,Geoff Taylor
+3916,Gavin Extence
+3917,Diana Hammermeister
+3918,J.G. Ballard
+3919,K.R. Dwyer
+3920,Jeffrey Toobin
+3921,Sarah Jio
+3922,Kyung-Sook Shin
+3923,신경숙
+3924,Chi-Young Kim
+3925,Brian Michael Bendis
+3926,Olivier Coipel
+3927,Tim Townsend
+3928,Rick Magyar
+3929,John Dell
+3930,Scott Hanna
+3931,James Taveras
+3932,Omar Otieku
+3933,Tom Valente
+3934,Esad Ribic
+3935,Booker T. Washington
+3936,Ishmael Reed
+3937,Laura Kaye
+3938,Albert Uderzo
+3939,Derek Hockridge
+3940,Gertrude Crampton
+3941,Robert Fulghum
+3942,Sarah Macdonald
+3943,Lisa Jewell
+3944,Yoko Kamio
+3945,神尾葉子
+3946,Steven Levy
+3947,Linda Kage
+3948,David Small
+3949,Ellis Avery
+3950,Tomoko Hayakawa
+3951,Jay Bonansinga
+3952,Jerzy Kosiński
+3953,Jonathan Haidt
+3954,Ilya Ilf
+3955,Eugene Petrov
+3956,Maurice Friedberg
+3957,John H.C. Richardson
+3958,Kimberly Kirberger
+3959,Megan Abbott
+3960,Alison Croggon
+3961,Simon R. Green
+3962,The Beatles
+3963,Paul McCartney
+3964,Ringo Starr
+3965,John Lennon
+3966,George Harrison
+3967,Christopher  Ryan
+3968,Cacilda Jethá
+3969,Annette Pollert
+3970,Vera B. Williams
+3971,Kiyoko Arai
+3972,David Hahn
+3973,Whitney G.
+3974,Jen Hatmaker
+3975,Chip Zdarsky
+3976,Sharon Kay Penman
+3977,Byron Katie
+3978,Stephen Mitchell
+3979,Sid Fleischman
+3980,Peter Sís
+3981,MinaLima
+3982,John A. Bertolini
+3983,Drew Karpyshyn
+3984,Elizabeth  Hall
+3985,Brigid Kemmerer
+3986,Richard Rhodes
+3987,Richard Koch
+3988,David V. Erdman
+3989,Katsuhiro Otomo
+3990,Yoko Umezawa
+3991,Linda M. York
+3992,Jo Duffy
+3993,Julie Maroh
+3994,Tachibana Higuchi
+3995,樋口 橘
+3996,William Least Heat-Moon
+3997,Jenny Davidson
+3998,Spencer W. Kimball
+3999,Anne Fortier
+4000,Gerard Way
+4001,Nate Piekos
+4002,Tony Ong
+4003,Jessica Livingston
+4004,Lacey Weatherford
+4005,Scott Sigler
+4006,Leila Sales
+4007,Gloria Naylor
+4008,Jacob Wyatt
+4009,Siobhan Vivian
+4010,Petra Durst-Benning
+4011,Samuel Willcocks
+4012,Maggie Shipstead
+4013,Scott Pratt
+4014,Irving Shulman
+4015,Steve Krug
+4016,Lindy West
+4017,Harper Sloan
+4018,Jim Kjelgaard
+4019,Carl Pfeuffer
+4020,Jaclyn Moriarty
+4021,Stephen R. Bissette
+4022,John Totleben
+4023,Rick Veitch
+4024,Ramsey Campbell
+4025,Laurie Thompson
+4026,Karl Weber
+4027,Catherine Coulter
+4028,James Lee Burke
+4029,Thomas à Kempis
+4030,William Benham
+4031,Peter Shaffer
+4032,Sam Smith
+4033,Doug Grud
+4034,John Ortberg
+4035,Janice Y.K. Lee
+4036,Livia E. Bitton-Jackson
+4037,Roy F. Baumeister
+4038,John Tierney
+4039,Ford Madox Ford
+4040,Kenneth Womack
+4041,William Baker
+4042,J.L. Bourne
+4043,Tony Shasteen
+4044,Nei Ruffino
+4045,Stephen Fry
+4046,John Corey Whaley
+4047,Shiv Khera
+4048,Leil Lowndes
+4049,Gosho Aoyama
+4050,Joshilyn Jackson
+4051,L.A. Meyer
+4052,Phil Knight
+4053,Paul Pilkington
+4054,Andrew Loomis
+4055,Tim Winton
+4056,Jack Ketchum
+4057,Natsuo Kirino
+4058,Philippa Pearce
+4059,Susan Einzig
+4060,Kevin Stein
+4061,David  Perlmutter
+4062,Kristin Loberg
+4063,Annie Dillard
+4064,Daron Acemoğlu
+4065,James A. Robinson
+4066,Marti Olsen Laney
+4067,Daphne Merkin
+4068,Kathryn Lasky
+4069,Gary Taubes
+4070,Steve Pugh
+4071,Carlos Ezquerra
+4072,John M. Barry
+4073,Paul Hattaway
+4074,Brother Yun
+4075,Saul Bellow
+4076,Tim Johnston
+4077,Kentaro Yabuki
+4078,Martha Stewart
+4079,Victor Schrager
+4080,E.D. Baker
+4081,Reginald Rose
+4082,David Mamet
+4083,Simon Bisley
+4084,Bernie Mireault
+4085,Anne Enright
+4086,Tori Spelling
+4087,Julia Scheeres
+4088,Angela Marsons
+4089,Langston Hughes
+4090,QuinRose
+4091,Soumei Hoshino
+4092,Caroline Alexander
+4093,Jay McLean
+4094,Lin-Manuel Miranda
+4095,Jeremy McCarter
+4096,Victoria Blake
+4097,Janet Briggs
+4098,Beth Wittlinger
+4099,Brian Lumley
+4100,Truddi Chase
+4101,Robert A. Phillips Jr.
+4102,Robison Wells
+4103,Amy Efaw
+4104,Mhairi McFarlane
+4105,Kevin D. Mitnick
+4106,William L. Simon
+4107,Steve Wozniak
+4108,Julianna Baggott
+4109,Robin Oliveira
+4110,Diane Duane
+4111,R.C.S. Libri
+4112,Robert Graysmith
+4113,Graeme Base
+4114,Elizabeth   Hunter
+4115,Leslie Feinberg
+4116,Amy  Stewart
+4117,Helen Marion Palmer
+4118,Dean Karnazes
+4119,Alexandra Potter
+4120,Rajaa Alsanea
+4121,Carrie Vaughn
+4122,Ha Jin
+4123,Judith Guest
+4124,Jen Wang
+4125,Dylan Thomas
+4126,Ben Avery
+4127,Mike S. Miller
+4128,Peter  May
+4129,Jerome Lawrence
+4130,Robert E.  Lee
+4131,Tony Hawks
+4132,Gary Jennings
+4133,Charlie Jane Anders
+4134,Amanda Knox
+4135,Jean Ferris
+4136,J.J. Abrams
+4137,Doug Dorst
+4138,Heather O'Neill
+4139,محمدعلی فروغی
+4140,قاسم غنی
+4141,Richard A. Knaak
+4142,Carolyn  Parkhurst
+4143,Ina May Gaskin
+4144,Melissa Müller
+4145,Rita Kimber
+4146,Robert Kimber
+4147,Ambrose Bierce
+4148,Katherine Allred
+4149,Dale Brown
+4150,Miriam Toews
+4151,Charles Stross
+4152,Sara Nović
+4153,Rachel Maddow
+4154,Don Winslow
+4155,Stephanie Dray
+4156,Laura Kamoie
+4157,Cynthia Kadohata
+4158,Peter Gross
+4159,Preeti Shenoy
+4160,Robert Hurley
+4161,Steven Naifeh
+4162,Gregory White Smith
+4163,Thomas  Moore
+4164,Laurie Notaro
+4165,Alice McDermott
+4166,Michael Thomas Ford
+4167,Elizabeth Ross
+4168,ROFry
+4169,Auguste Maquet
+4170,Mike Mullin
+4171,Kim Holden
+4172,Trinka Hakes Noble
+4173,Dorothy Gilman
+4174,Karen Miller
+4175,Christiane F.
+4176,Kai Hermann
+4177,Horst Rieck
+4178,John             Lewis
+4179,Andrew Aydin
+4180,Nate Powell
+4181,Hugh Laurie
+4182,R.K. Narayan
+4183,Mark Manson
+4184,James Grady
+4185,Jeff Hertzberg
+4186,Zoë François
+4187,Mark Luinenburg
+4188,V.S. Naipaul
+4189,John Locke
+4190,Nicholas Carr
+4191,Natasha Solomons
+4192,Martin Luther King Jr.
+4193,Clayborne Carson
+4194,Mineko Iwasaki
+4195,Rande Brown
+4196,James Tynion IV
+4197,Jason Fabok
+4198,Becky Cloonan
+4199,Andy Clarke
+4200,Sandu Florea
+4201,Howard E. Wasdin
+4202,Stephen Templin
+4203,Jana Aston
+4204,J.D. Horn
+4205,Gordon B. Hinckley
+4206,Helena Hunting
+4207,Irin Carmon
+4208,Shana Knizhnik
+4209,Jennifer Estep
+4210,John Galsworthy
+4211,Laurie Faria Stolarz
+4212,James Anderson
+4213,George Carlin
+4214,Firoozeh Dumas
+4215,John P. Kotter
+4216,Gene Wolfe
+4217,Georgette Heyer
+4218,Friedrich A. Hayek
+4219,Marko Kloos
+4220,William Pène du Bois
+4221,Donald A. Norman
+4222,Cathy Glass
+4223,Joanna Weaver
+4224,Laura Lippman
+4225,Leslye Walton
+4226,Anna Lee Waldo
+4227,Gemma Malley
+4228,Obert Skye
+4229,Stephen E. Robinson
+4230,Loreth Anne White
+4231,Karen Chance
+4232,Lori Brighton
+4233,Deb Perelman
+4234,J. Michael Straczynski
+4235,Shane Davis
+4236,Sandra Hope
+4237,Barbara Ciardo
+4238,Rob Leigh
+4239,John Foxe
+4240,W. Grinton Berry
+4241,Rachel Gibson
+4242,Michael Dorris
+4243,Seanan McGuire
+4244,Robert Lynn Asprin
+4245,Elizabeth Reyes
+4246,Simon Kuper
+4247,Stefan Szymanski
+4248,Lurlene McDaniel
+4249,Sandy   Hall
+4250,John Verdon
+4251,James L. Ferrell
+4252,Betty Friedan
+4253,عبدالله المغلوث
+4254,Meg Jay
+4255,John McCrea
+4256,Michael Whelan
+4257,David Colbert
+4258,Peter H. Reynolds
+4259,محمد عبد الرحمن العريفي
+4260,James Allworth
+4261,Karen Dillon
+4262,Jon Klassen
+4263,Denis Leary
+4264,Françoise Sagan
+4265,Corban Addison
+4266,John Steakley
+4267,Ilon Wikland
+4268,Jill M. Morgan
+4269,Jacqueline Wilson
+4270,Nick Sharratt
+4271,Evan Wright
+4272,Hope Jahren
+4273,Patricia Gaffney
+4274,Emmy Laybourne
+4275,Teri Terry
+4276,Pramoedya Ananta Toer
+4277,Lorrie Moore
+4278,Rebecca Forster
+4279,Andrew Sinclair
+4280,Kevin Wignall
+4281,Cliff Chiang
+4282,Tony Akins
+4283,Dan Green
+4284,Matthew Wilson
+4285,David Scott Kastan
+4286,Ed Emberley
+4287,Jinsei Kataoka
+4288,Kazuma Kondou
+4289,Linda Lafferty
+4290,Robert Harling
+4291,David Axton
+4292,Caralyn Buehner
+4293,Mark Buehner
+4294,Alessandra Torre
+4295,Sidney Hook
+4296,Jack Fruchtman Jr.
+4297,David Farland
+4298,Suzanne Rindell
+4299,Alan Dean Foster
+4300,J.M. Darhower
+4301,Sara Pennypacker
+4302,Marla Frazee
+4303,Cassie Dandridge Selleck
+4304,Geoff Colvin
+4305,George C. Perry
+4306,Clive Barda
+4307,Jane Rice
+4308,Andrew Lloyd Webber
+4309,Joel Martinsen
+4310,Pepper Winters
+4311,Martin Sixsmith
+4312,Jim Benton
+4313,Liz Murray
+4314,Tony Parsons
+4315,Miranda Beverly-Whittemore
+4316,John Gribbin
+4317,F. Paul Wilson
+4318,Chris Tebbetts
+4319,Laura Park
+4320,David A. Vise
+4321,Hans Fallada
+4322,Michael Hofmann
+4323,Geoff Wilkes
+4324,Alwyn Hamilton
+4325,Joseph L. Henderson
+4326,Jolande Jacobi
+4327,John Freeman
+4328,Marie-Louise von Franz
+4329,Gerald N. Lund
+4330,Steven  Rowley
+4331,Louise Doughty
+4332,Stephanie Evanovich
+4333,Eiji Yoshikawa
+4334,Charles Terry
+4335,Edwin O. Reischauer
+4336,Matthew      Lewis
+4337,Arnaldur Indriðason
+4338,Bernard Scudder
+4339,Lynda Mullaly Hunt
+4340,Jim Cymbala
+4341,Dean Merrill
+4342,Megan Shepherd
+4343,Mark Carwardine
+4344,Lucy Knisley
+4345,Lambert M. Surhone
+4346,Shayla Black
+4347,Arlette Elkaïm-Sartre
+4348,Annie Cohen-Solal
+4349,Carol Macomber
+4350,Scott Belsky
+4351,Rachel Isadora
+4352,Rory Stewart
+4353,Sharon Guskin
+4354,Rod Campbell
+4355,Hannah Harrington
+4356,M.J. Arlidge
+4357,Kitty French
+4358,Vaddey Ratner
+4359,Jack Gantos
+4360,Ralph Waldo Emerson
+4361,Adele Faber
+4362,Elaine Mazlish
+4363,Kimberly Ann Coe
+4364,Joseph Stein
+4365,Jerry Bock
+4366,Sheldon Harnick
+4367,Sydney Taylor
+4368,Katharine Graham
+4369,Jane Harper
+4370,Charlotte Hughes
+4371,Anthony R. Ferris
+4372,Rolf Potts
+4373,J.C. Reed
+4374,Matthew Mather
+4375,Nujood Ali
+4376,Delphine Minoui
+4377,Linda Coverdale
+4378,David Auburn
+4379,Damon Knight
+4380,Robert A. Caro
+4381,Dan Jurgens
+4382,Jerry Ordway
+4383,Louise Simonson
+4384,Roger Stern
+4385,Jon Bogdanove
+4386,Tom Grummett
+4387,Jackson Butch Guice
+4388,Brett Breeding
+4389,Rick Burchett
+4390,Doug Hazlewood
+4391,Dennis Janke
+4392,Denis Rodier
+4393,Steven Hall
+4394,Sonali Deraniyagala
+4395,Andrew Solomon
+4396,Barbara Park
+4397,Denise Brunkus
+4398,Maud Hart Lovelace
+4399,Lois Lenski
+4400,Sara Zarr
+4401,Diane Mott Davidson
+4402,James  Jones
+4403,Michael Moore
+4404,Gerda Weissmann Klein
+4405,Elio M. García Jr.
+4406,Linda Antonsson
+4407,Nando Parrado
+4408,Vince Rause
+4409,Kimberly Brubaker Bradley
+4410,مرضیه ورشوساز
+4411,Zoë Heller
+4412,Dorothea Benton Frank
+4413,Anita Sengupta
+4414,G.P. Ching
+4415,Rhys Bowen
+4416,Elizabeth Haydon
+4417,Amin Maalouf
+4418,Russell Harris
+4419,NoViolet Bulawayo
+4420,Marian Potter
+4421,Scott Cunningham
+4422,Cath Crowley
+4423,John Steptoe
+4424,Molly Wizenberg
+4425,Martin E.P. Seligman
+4426,John Lawrence Peterson
+4427,Roberta Carter Clark
+4428,Barbara Siebel Thomas
+4429,Cynthia Voigt
+4430,James Alexander Thom
+4431,Cristin Terrill
+4432,Kimberly Rae Miller
+4433,Kathleen Winsor
+4434,John  Stephens
+4435,Doug Stanton
+4436,Yuna Kagesaki
+4437,Patricia Polacco
+4438,Tiffany Reisz
+4439,William  Kennedy
+4440,Paul Theroux
+4441,Darick Robertson
+4442,Liz Moore
+4443,Lloyd Jones
+4444,Victoria Pearson
+4445,John Patrick Shanley
+4446,Cate Tiernan
+4447,Laurie Fabiano
+4448,Søren Kierkegaard
+4449,Alastair Hannay
+4450,Amelia Atwater-Rhodes
+4451,Wallace Tripp
+4452,Thor Heyerdahl
+4453,Nigel Calder
+4454,Robert W. Lawson
+4455,Anna Maxted
+4456,David James Duncan
+4457,Shawn Achor
+4458,Kathy  Keller
+4459,Philip Tan
+4460,Janet Stevens
+4461,Matthew J. Bruccoli
+4462,Tyler Oakley
+4463,Laurence Sterne
+4464,Melvyn New
+4465,Giles Andreae
+4466,Guy Parker-Rees
+4467,Mia Ikumi
+4468,Reiko Yoshida
+4469,Emily M. Danforth
+4470,Sue Klebold
+4471,Peter Laslett
+4472,Raymond Geuss
+4473,David  Arnold
+4474,Barbara Claypole White
+4475,Nick Cutter
+4476,Stephen Tapscott
+4477,Amy Bloom
+4478,Georg Wilhelm Friedrich Hegel
+4479,A.V. Miller
+4480,John Niemeyer Findlay
+4481,Sarah Mlynowski
+4482,Julie Gregory
+4483,Paulette Jiles
+4484,Devdutt Pattanaik
+4485,Anthony Hope
+4486,Tammy Falkner
+4487,J.P. Delaney
+4488,Mark Powers
+4489,Ardian Syaf
+4490,Alex Kava
+4491,Allan Curless
+4492,M.O. Walsh
+4493,Mika Waltari
+4494,ذبیح‌الله منصوری
+4495,Marie Force
+4496,Tayeb Salih
+4497,Denys Johnson-Davies
+4498,Éric-Emmanuel Schmitt
+4499,Harold S. Kushner
+4500,Susan Coolidge
+4501,Philip G. Zimbardo
+4502,Nancy Pickard
+4503,Michael Pritchard
+4504,Rusty Young
+4505,Thomas McFadden
+4506,Fuyumi Soryo
+4507,Alice Waters
+4508,Michelle Richmond
+4509,Marv Wolfman
+4510,George Pérez
+4511,John Hodgman
+4512,Patricia Crampton
+4513,Neil Smith
+4514,Elisabeth Naughton
+4515,Tan Twan Eng
+4516,Claudia Rankine
+4517,Sarah Prineas
+4518,Antonio Javier Caparo
+4519,Michael Azerrad
+4520,Rosalind Miles
+4521,Guy Delisle
+4522,Courtney Maum
+4523,Michael E. Porter
+4524,Wayne A. Grudem
+4525,Sarah Andersen
+4526,R. Scott Bakker
+4527,Kristin Kimball
+4528,Melissa Landers
+4529,Laura Ruby
+4530,Marcus Samuelsson
+4531,Stephanie Garber
+4532,Cheryl Rainfield
+4533,Ahmad Fuadi
+4534,Rick Atkinson
+4535,Jo Walton
+4536,Garr Reynolds
+4537,Tom Sniegoski
+4538,Thomas E. Sniegoski
+4539,Josh Kaufman
+4540,Scott  Hawkins
+4541,Joel Osteen
+4542,Jennifer L. Holm
+4543,Mary Beth Chapman
+4544,Steven Curtis Chapman
+4545,Karen V. Kukil
+4546,Jill Conner Browne
+4547,Debra Dean
+4548,Hannu Rajaniemi
+4549,Ludwig Wittgenstein
+4550,Spencer Quinn
+4551,Caroline Knapp
+4552,Kalayna Price
+4553,Mary Gordon
+4554,Steven Callahan
+4555,Howard Schultz
+4556,Joanne Gordon
+4557,Laurence Rees
+4558,Slavomir Rawicz
+4559,Durjoy Datta
+4560,Maanvi Ahuja
+4561,Robyn Carr
+4562,José Mauro de Vasconcelos
+4563,قاسم صنعوی
+4564,Ivan Doig
+4565,Steve Martini
+4566,Gloria Levine
+4567,Walter Mosley
+4568,Jane Ray
+4569,Jim Thompson
+4570,Mary Elizabeth Braddon
+4571,Jodi Lynn Anderson
+4572,Amanda Foreman
+4573,A.C. Gaughen
+4574,Jimmy Palmiotti
+4575,Machado de Assis
+4576,Robert Shea
+4577,Robert Anton Wilson
+4578,Alexander Gordon Smith
+4579,Jay Ryan
+4580,Nancy Thayer
+4581,Poppy Z. Brite
+4582,Alan W. Watts
+4583,Ramez Naam
+4584,Kathleen E. Woodiwiss
+4585,Dorie Greenspan
+4586,Alan    Richardson
+4587,Aya Nakahara
+4588,Pookie Rolf
+4589,Sharon Mazel
+4590,Mark D. Widome
+4591,Kristin Levine
+4592,Phillip C. McGraw
+4593,Hidekaz Himaruya
+4594,Andrew Stanton
+4595,Herman Parish
+4596,Lynn Sweat
+4597,Eric Schmidt
+4598,Jonathan Rosenberg
+4599,José Maria de Eça de Queirós
+4600,Ester de Lemos
+4601,Amy Gentry
+4602,Amanda Grange
+4603,Miranda Hart
+4604,Tim Hamilton
+4605,Maki Minami
+4606,Hiroshi Sakurazaka
+4607,桜坂洋
+4608,Joseph Reeder
+4609,Wanda Gág
+4610,Ella Carey
+4611,Philip C. Stead
+4612,Erin E. Stead
+4613,Smith Henderson
+4614,Lisa Jackson
+4615,Erskine Caldwell
+4616,Lewis Nordan
+4617,Kate Summerscale
+4618,Loretta Chase
+4619,Glenn Beck
+4620,Larry Bird
+4621,Earvin Johnson
+4622,Jackie MacMullan
+4623,Tony Hillerman
+4624,Cammie McGovern
+4625,Susan Abulhawa
+4626,Melissa Nathan
+4627,Misty Bernall
+4628,Rita Golden Gelman
+4629,Lauren Blakely
+4630,Elizabeth Bard
+4631,Michael Pietsch
+4632,Confucius
+4633,D.C. Lau
+4634,Pamela Des Barres
+4635,Dave Navarro
+4636,Giuseppe Tomasi di Lampedusa
+4637,Paul Jenkins
+4638,Joe Quesada
+4639,Bill Jemas
+4640,Eileen Wilks
+4641,Sunny
+4642,Sara Douglass
+4643,Sandra Gulland
+4644,حسن الجندي
+4645,Adam Gidwitz
+4646,Alisa Valdes
+4647,Alisa Valdes-Rodriguez
+4648,Luke Rhinehart
+4649,Krista Ritchie
+4650,Becca Ritchie
+4651,Jill Dembowski
+4652,Elijah Wood
+4653,Spencer Locke
+4654,Eleanor Coerr
+4655,Ronald Himler
+4656,Josephine Tey
+4657,Anaïs Nin
+4658,Stephen Lang
+4659,غسان كنفاني
+4660,Mark Mathabane
+4661,Eugène Vinaver
+4662,صلاح جاهين
+4663,يحيى حقي
+4664,Gene Stratton-Porter
+4665,T.M. Frazier
+4666,Pierre A. Walker
+4667,Nancy Reagin
+4668,Masaru Emoto
+4669,David A. Thayne
+4670,Jason Mott
+4671,Ramachandra Guha
+4672,Ryan Holiday
+4673,Kate Grenville
+4674,Ben Carson
+4675,Linda Williams
+4676,Megan Lloyd
+4677,R.C. Sproul
+4678,Carole Radziwill
+4679,Nancy E. Shaw
+4680,Margot Apple
+4681,Isai Kamen
+4682,Bruno Ernst
+4683,John E. Brigham
+4684,Steve Perry
+4685,Al Ries
+4686,Jack Trout
+4687,J.B. Salsbury
+4688,Hazel Gaynor
+4689,Gary Keller
+4690,Jay Papasan
+4691,Sue Heap
+4692,Omar Tyree
+4693,Alisa Kwitney
+4694,Marc Guggenheim
+4695,Alex Maleev
+4696,Paul Pen
+4697,Simon Bruni
+4698,America's Test Kitchen
+4699,Daniel J. Van Ackere
+4700,Phaedra Patrick
+4701,Jodi Meadows
+4702,William Kamkwamba
+4703,Bryan Mealer
+4704,Katherine Addison
+4705,Adam Makos
+4706,Larry Alexander
+4707,Yoshitaka Amano
+4708,John Cheever
+4709,Neil Simon
+4710,V.S. Ramachandran
+4711,Sandra Blakeslee
+4712,Drew Barrymore
+4713,Mario Benedetti
+4714,Tamara Ireland Stone
+4715,James Andrew Miller
+4716,Tom Shales
+4717,Morten T. Hansen
+4718,Emma Vieceli
+4719,Leigh Dragoon
+4720,Mem Fox
+4721,Jane Dyer
+4722,Jessica Verday
+4723,P.B. Kerr
+4724,Joel Holland
+4725,R.S. Grey
+4726,عزالدين شكري فشير
+4727,Sara Quin
+4728,Joan Bauer
+4729,A.M. Homes
+4730,Naomi Wolf
+4731,Lane T. Dennis
+4732,Douglas E. Richards
+4733,Miklós Nyiszli
+4734,Tibère Kremer
+4735,Bruno Bettelheim
+4736,Richard Seaver
+4737,Kathryn Jackson
+4738,Byron Jackson
+4739,Gustav Tenggren
+4740,Robert Baldick
+4741,Geoffrey Wall
+4742,Mike Birbiglia
+4743,Phil Robertson
+4744,Mark Schlabach
+4745,Raditya Dika
+4746,Tara Sue Me
+4747,Jonah Berger
+4748,Terry McMillan
+4749,Joe Navarro
+4750,Marvin Karlins
+4751,Lauren Willig
+4752,Stephen Sondheim
+4753,Hugh Wheeler
+4754,Christopher Godfrey Bond
+4755,Shūsaku Endō
+4756,William Johnston
+4757,Rachel Ward
+4758,Bruce Springsteen
+4759,Wednesday Martin
+4760,Margot Lee Shetterly
+4761,D. Ross Campbell
+4762,Carl R. Rogers
+4763,Masami Tsuda
+4764,Darcy Lockman
+4765,Jack Niida
+4766,Howard Jacobson
+4767,Iris Rainer Dart
+4768,David Almond
+4769,Maxwell Maltz
+4770,Mary Lawson
+4771,Leslie Marmon Silko
+4772,Deborah Ellis
+4773,Stephen Clarke
+4774,Frantz Fanon
+4775,Richard Philcox
+4776,Homi K. Bhabha
+4777,David Kopp
+4778,Susan Massotty
+4779,Robert Jackson Bennett
+4780,Bruce Coville
+4781,Lauren Henderson
+4782,Chris Manby
+4783,Jill A. Davis
+4784,Stella Duffy
+4785,Adèle Lang
+4786,Carole Matthews
+4787,Isabel Wolff
+4788,Jessica Adams
+4789,Louise Bagshawe
+4790,Emily Barr
+4791,Jenny Colgan
+4792,Lynda Curnyn
+4793,Nicola Ferguson
+4794,C.S. Friedman
+4795,David R. Gillham
+4796,James D. Watson
+4797,Jamie Oliver
+4798,Shoichi Aoki
+4799,Mark Sanders
+4800,Shoich Aoki
+4801,Mary Westmacott
+4802,Fiona Carnarvon
+4803,S.M. Stirling
+4804,Bethany McLean
+4805,Peter Elkind
+4806,John Shors
+4807,Brian Coffey
+4808,Kurt Cobain
+4809,Mary Downing Hahn
+4810,Andrew Pepoy
+4811,Ανταίος Χρυσοστομίδης
+4812,Ελευθερία Κοψιδά
+4813,Clifford D. Simak
+4814,Henri J.M. Nouwen
+4815,Charles Wheelan
+4816,Addison Moore
+4817,Laura Wiess
+4818,Judith Krantz
+4819,Sandra Dallas
+4820,Janne Teller
+4821,Martin Aitken
+4822,Eduardo Risso
+4823,Liz Kessler
+4824,Sarah Gibb
+4825,Sarah Hepola
+4826,Joe Hart
+4827,Kelly Jones
+4828,Daniel Vozzo
+4829,Lee Loughridge
+4830,Steve Oliff
+4831,Rus Wooton
+4832,Morgan Rice
+4833,Kōbō Abe
+4834,E. Dale Saunders
+4835,Helen R. Lane
+4836,Rodney Ramos
+4837,James  Hankins
+4838,Amy Zhang
+4839,Sheldon Vanauken
+4840,Anna Jean Mayhew
+4841,Jennifer Ashley
+4842,Stephen Hunter
+4843,Kendra Elliot
+4844,Esther Earl
+4845,Lori Earl
+4846,Wayne Earl
+4847,Pauline Réage
+4848,Sabine d'Estree
+4849,Sean Patrick
+4850,Alan Jay Lerner
+4851,Elizabeth Norris
+4852,J.G. Jones
+4853,Chris Claremont
+4854,Noam Chomsky
+4855,Edward S. Herman
+4856,Gerry Bothmer
+4857,Horace Walpole
+4858,Julia Pierpont
+4859,Anne Sexton
+4860,Maxine Kumin
+4861,David Hackett Fischer
+4862,Waris Dirie
+4863,Cathleen Miller
+4864,Tom Peters
+4865,Robert H. Waterman Jr.
+4866,Emily Raymond
+4867,Bill Finger
+4868,Gardner F. Fox
+4869,Bob Kane
+4870,Jerry Robinson
+4871,Sheldon Moldoff
+4872,Eric Blehm
+4873,Lisa Tawn Bergren
+4874,Bob E. Flick
+4875,Jim Gallant
+4876,Luciano Bianciardi
+4877,Erica Jong
+4878,Sarah Blakley-Cartwright
+4879,David Leslie Johnson
+4880,Rashmi Bansal
+4881,Nickolas Butler
+4882,Mireille Guiliano
+4883,Laura Whitcomb
+4884,pleasefindthis
+4885,Iain S. Thomas
+4886,Jon Ellis
+4887,Natasha Anders
+4888,Angela Elwell Hunt
+4889,Tim Jonke
+4890,Brent Curtis
+4891,Charles Tomlinson
+4892,Ali Smith
+4893,Patricia Ingham
+4894,Lesley Livingston
+4895,Franklin Foer
+4896,Fernando Pessoa
+4897,Richard Zenith
+4898,Geoff Johns
+4899,Gary Frank
+4900,Jon Sibal
+4901,Brad Anderson
+4902,Sam Lamott
+4903,Manning Marable
+4904,Marlo Morgan
+4905,Bert Dodson
+4906,Gene Ha
+4907,Joshua Middleton
+4908,Iñaki Miranda
+4909,Len Deighton
+4910,Marion Cunningham
+4911,Fannie Merritt Farmer
+4912,Archibald Candy Corporation
+4913,بهاء طاهر
+4914,Keary Taylor
+4915,Flann O'Brien
+4916,Suzanne Wright
+4917,Hergé
+4918,Leslie Lonsdale-Cooper
+4919,Michael Turner
+4920,Ottessa Moshfegh
+4921,Nicholas Ganz
+4922,Tristan Manco
+4923,Ed Young
+4924,Anita Amirrezvani
+4925,Anne Rampling
+4926,Mary-Jane Knight
+4927,Robert Foster
+4928,Lucinda Riley
+4929,Cynthia Brantley Johnson
+4930,Alyssa  Harad
+4931,Uwem Akpan
+4932,Elly Griffiths
+4933,Ebba Segerberg
+4934,John Van Fleet
+4935,Jesse Delperdang
+4936,Harold McGee
+4937,Jodee Blanco
+4938,Gemma Burgess
+4939,Lama Surya Das
+4940,Edie Claire
+4941,Kim van Alkemade
+4942,David Byrne
+4943,Heather Burch
+4944,Nicky Cruz
+4945,Jamie Buckingham
+4946,August Wilson
+4947,Richard Wurmbrand
+4948,Lynda Cohen Loigman
+4949,Daniel Coyle
+4950,John Farrell
+4951,Elizabeth Little
+4952,Carrie Anne Noble
+4953,David Simon
+4954,Benedict Freedman
+4955,Nancy Freedman
+4956,Connor Franta
+4957,Rene Denfeld
+4958,Paul  Hoffman
+4959,Katie Cotugno
+4960,Adam Gopnik
+4961,Tyler Hamilton
+4962,Oliver Brock
+4963,Samad Behrangi
+4964,Robertson Davies
+4965,Karen Tack
+4966,Catherine Bybee
+4967,Dick Riley
+4968,Pam McAllister
+4969,Bruce Cassiday
+4970,L.A. Casey
+4971,Walter Lord
+4972,Brady Udall
+4973,Donald Ray Pollock
+4974,Saroo Brierley
+4975,Clare Naylor
+4976,Mimi Hare
+4977,Matthew Desmond
+4978,Genevieve Cogman
+4979,Melissa Anelli
+4980,Francisco X. Stork
+4981,Tere Liye
+4982,Jeffrey Brown
+4983,C.J. Box
+4984,Jill Alexander Essbaum
+4985,Amanda Brown
+4986,Susan Dennard
+4987,Gavin Menzies
+4988,Hope Larson
+4989,Liza Klaussmann
+4990,G.E.M. Anscombe
+4991,Claire Contreras
+4992,Scott Dikkers
+4993,Maria Schneider
+4994,John Krewson
+4995,Robert Siegel
+4996,Todd Hanson
+4997,Carol Kolb
+4998,Mike Loew
+4999,Tim Harrod
+5000,Will Durant
+5001,Elaine Pagels
+5002,Kyle Mills
+5003,Armand Schultz
+5004,American Psychiatric Association
+5005,Kiyohiko Azuma
+5006,あずま きよひこ
+5007,Black Elk
+5008,John G. Neihardt
+5009,Sara Ryan
+5010,Tom Standage
+5011,Karen   White
+5012,Robert Hicks
+5013,Randy Alcorn
+5014,Yoko Tanaka
+5015,محمد المنسي قنديل
+5016,Mohamed Mansi Qandil
+5017,Stephen R. Lawhead
+5018,حسن كمال
+5019,Dolen Perkins-Valdez
+5020,Beth Moore
+5021,John A. Byrne
+5022,Mike Barnicle
+5023,خالد الباتلي
+5024,Anita Brookner
+5025,Joe Sachs
+5026,Emily Murdoch
+5027,Jill Murphy
+5028,Cynthia Rylant
+5029,Siri Hustvedt
+5030,Todd J. McCaffrey
+5031,Ken Robinson
+5032,Lou Aronica
+5033,William C. Dietz
+5034,Billy Collins
+5035,Bob Mayer
+5036,Apostolos Doxiadis
+5037,Christos H. Papadimitriou
+5038,Alecos Papadatos
+5039,Annie Di Donna
+5040,Laurent Binet
+5041,Kate Andersen Brower
+5042,Lori Nelson Spielman
+5043,T.J. Reed
+5044,T.A. Barron
+5045,Iris Murdoch
+5046,Mary Kinzie
+5047,L. Ron Hubbard
+5048,Carol Burnett
+5049,Samuel Shem
+5050,Ayşe Kulin
+5051,John W. Baker
+5052,Keri Smith
+5053,Edward E. Ericson Jr.
+5054,Heinrich Harrer
+5055,Suzanne Weyn
+5056,Larry Levin
+5057,Rose Levy Beranbaum
+5058,Maria Guarnaschelli
+5059,Vincent Lee
+5060,Manuela Paul
+5061,Dean G. Bornstein
+5062,Robert  Beatty
+5063,George Lucas
+5064,Sarah Turnbull
+5065,Amélie Nothomb
+5066,Angela Johnson
+5067,Christopher Chabris
+5068,Daniel Simons
+5069,Steve Toltz
+5070,Ramit Sethi
+5071,Jeff Wheeler
+5072,Charles Bernard Nordhoff
+5073,James Norman Hall
+5074,Ken Akamatsu
+5075,William Arntz
+5076,Betsy Chasse
+5077,Mark Vicente
+5078,Johanna Lindsey
+5079,Shirley Foster
+5080,Sylvia Raphael
+5081,Christopher Prendergast
+5082,Marcella Hazan
+5083,Karin Kretschmann
+5084,Jess Rothenberg
+5085,April Henry
+5086,Leah Wilson
+5087,Mary Borsellino
+5088,Terri  Clark
+5089,Adrienne Kress
+5090,Sarah Darer Littman
+5091,Cara Lockwood
+5092,Elizabeth M. Rees
+5093,Lili Wilkinson
+5094,Blythe Woolston
+5095,Maggie Nelson
+5096,Jann S. Wenner
+5097,Corey Seymour
+5098,Dominic Smith
+5099,Louise Jensen
+5100,Margaret Leroy
+5101,Thomas C. Foster
+5102,Bruce Campbell
+5103,Bettina Abarbanell
+5104,Rolf Dobelli
+5105,Ellen Stoll Walsh
+5106,L.D. Davis
+5107,Ulrich Bischoff
+5108,Charles Harrison
+5109,Paul Wood
+5110,Hervé Tullet
+5111,Christopher Franceschelli
+5112,Alfred Tennyson
+5113,Charles Keeping
+5114,Jamie Delano
+5115,John Ridgway
+5116,Alfredo Alcalá
+5117,Jane Lynch
+5118,Lisa Dickey
+5119,Jonathan Renshaw
+5120,سلطان موسى الموسى
+5121,Walter Moers
+5122,John Brownjohn
+5123,Raymond Briggs
+5124,Winston Graham
+5125,Gregg Hurwitz
+5126,Bella Andre
+5127,Roland Merullo
+5128,Suetonius
+5129,Michael Grant
+5130,Ibraheem Abbas
+5131,إبراهيم عباس
+5132,Yasser Bahjatt
+5133,Charlie LeDuff
+5134,Philip Reeve
+5135,Mark Pearson
+5136,Gemma Halliday
+5137,Bernadette Rossetti-Shustak
+5138,Caroline Jayne Church
+5139,Jim Krueger
+5140,Doug Braithwaite
+5141,William Nicholson
+5142,Scarlett Thomas
+5143,Daniel Wallace
+5144,Lisa O'Donnell
+5145,Tim Tebow
+5146,Nathan Whitaker
+5147,Patricia M. Scarry
+5148,James Luceno
+5149,Anderson Cooper
+5150,Gloria Vanderbilt
+5151,Ann Cleeves
+5152,Sarah L. Delany
+5153,A. Elizabeth Delany
+5154,Amy Hill Hearth
+5155,Peter Hedges
+5156,J.S. Scott
+5157,Sarah Pinborough
+5158,Robert W. Chambers
+5159,E.F. Bleiler
+5160,Nathaniel Branden
+5161,Susan  Wilson
+5162,Randy Susan Meyers
+5163,Ruth Wariner
+5164,Charles M. Schulz
+5165,Adrian Nicole LeBlanc
+5166,Benedict Jacka
+5167,Victoria Helen Stone
+5168,Sharon G. Flake
+5169,Pascal Mercier
+5170,Barbara Harshav
+5171,Tessa Dare
+5172,Martha Grimes
+5173,Lucie Whitehouse
+5174,The Waiter
+5175,Steve Dublanica
+5176,Grant Blackwood
+5177,Melanie Rawn
+5178,Breena Clarke
+5179,Nancy Leigh DeMoss
+5180,Joe Sacco
+5181,Jean   Stone
+5182,Yangsze Choo
+5183,Karina Halle
+5184,Twyla Tharp
+5185,Mourid Barghouti
+5186,مريد البرغوثي
+5187,Jocelyn Davies
+5188,Mark Greaney
+5189,Miles Davis
+5190,Quincy Troupe
+5191,Elizabeth Winthrop
+5192,Steven Tyler
+5193,Josh Bazell
+5194,William S. Baring-Gould
+5195,Eric Hill
+5196,Yasunari Kawabata
+5197,Edward G. Seidensticker
+5198,Ergin Altay
+5199,Kim Gruenenfelder
+5200,Morris Gleitzman
+5201,Gary Brandner
+5202,Ilana Tan
+5203,Oprah Winfrey
+5204,Sara B. Larson
+5205,Mircea Eliade
+5206,Christina McKenna
+5207,Glen David Gold
+5208,Georges Bataille
+5209,Dovid Bergelson
+5210,Robert Hass
+5211,Randolph Hogan
+5212,Christiane Northrup
+5213,Lindsay Ashford
+5214,Danielle L. Jensen
+5215,Andy Cohen
+5216,Assata Shakur
+5217,Angela Y. Davis
+5218,Lennox S. Hinds
+5219,Paul Galdone
+5220,Peter Christen Asbjørnsen
+5221,Willow Aster
+5222,Corina Bomann
+5223,Alison Layland
+5224,Edward M. Kennedy
+5225,James Hilton
+5226,Nella Larsen
+5227,Thadious M. Davis
+5228,Michael Reaves
+5229,Harry Bernstein
+5230,Brenna Yovanoff
+5231,Tony Hendra
+5232,Homer Hickam
+5233,Val McDermid
+5234,Robin Norwood
+5235,Perry Moore
+5236,Alex Kotlowitz
+5237,John D. Fitzgerald
+5238,Sonya Sones
+5239,Danielle Trussoni
+5240,Paula H. Deen
+5241,J.S. Bernstein
+5242,Nicholas Pileggi
+5243,Patrick Stewart
+5244,عباس معروفی
+5245,Cynthia Swanson
+5246,Anatoli Boukreev
+5247,G. Weston DeWalt
+5248,Django Wexler
+5249,Bart D. Ehrman
+5250,George Gordon Byron
+5251,Peter J. Manning
+5252,Susan J. Wolfson
+5253,Anna Gavalda
+5254,Peter Lynch
+5255,John Rothchild
+5256,Bertolt Brecht
+5257,David Hare
+5258,Nic Pizzolatto
+5259,Mac Barnett
+5260,Justin Torres
+5261,Edmund Spenser
+5262,Thomas P. Roche
+5263,C. Patrick O'Donnell
+5264,Alissa Nutting
+5265,Arthur Nersesian
+5266,Steve Alten
+5267,John O'Hara
+5268,Janet Ahlberg
+5269,Allan Ahlberg
+5270,Gene Kim
+5271,Kevin Behr
+5272,George Spafford
+5273,Brandon Stanton
+5274,Tabitha King
+5275,Erin Gruwell
+5276,Zlata Filipović
+5277,The Freedom Writers
+5278,Fareed Zakaria
+5279,Dinah Bucholz
+5280,Bill Browder
+5281,David Bach
+5282,Cat Patrick
+5283,Jill Leovy
+5284,Terry Jones
+5285,Paul Torday
+5286,Alex  Ross
+5287,Katie Klein
+5288,Trish Doller
+5289,Glenn Greenwald
+5290,Hafez
+5291,John L. Parker Jr.
+5292,Ben Hatke
+5293,Barbara Reynolds
+5294,William  Boyd
+5295,Amy Lichtenhan
+5296,A.L. Jackson
+5297,David Lebovitz
+5298,Grace Draven
+5299,Ronald C. White Jr.
+5300,Sylvan Barnet
+5301,Alvin Kernan
+5302,Russell Fraser
+5303,Gayle Tzemach Lemmon
+5304,Tonya Hurley
+5305,Alafair Burke
+5306,Aaron Alexovich
+5307,Larry Bond
+5308,Patrick Larkin
+5309,Rebecca Cantrell
+5310,Josh Kilmer-Purcell
+5311,Michael Herr
+5312,Lorenzo Carcaterra
+5313,Walter Benjamin
+5314,Michael W. Jennings
+5315,Brigid Doherty
+5316,Edmund F.N. Jephcott
+5317,Rodney Livingstone
+5318,Howard Eiland
+5319,Thomas Y. Levin
+5320,Sarah Palin
+5321,Dewey Whetsell
+5322,Anne Byrn
+5323,Anthony Loew
+5324,Forrest Carter
+5325,Richard Brautigan
+5326,Ali Novak
+5327,Fallzswimmer
+5328,Crissy Calhoun
+5329,Laurann Dohner
+5330,David B.
+5331,Tracy Letts
+5332,Susan Elia MacNeal
+5333,Christopher Priest
+5334,Donald McCaig
+5335,Melody Anne
+5336,Andrew Hunt
+5337,Dave Thomas
+5338,Katee Robert
+5339,Richard Poe
+5340,Pamela Rambo
+5341,Clem Robins
+5342,Diablo Cody
+5343,أنيس منصور
+5344,Steven Spielberg
+5345,Robert O'Keefe
+5346,F. Murray Abraham
+5347,Michael York
+5348,Kate Nelligan
+5349,David Purdham
+5350,Audre Lorde
+5351,Hye-Kyung Baek
+5352,Amy Waldman
+5353,Ian McKellen
+5354,Jenna Black
+5355,Stephen Jones
+5356,Kim Newman
+5357,Brian Mooney
+5358,Nicholas Royle
+5359,David Langford
+5360,Michael Marshall Smith
+5361,Basil Copper
+5362,Jack Yeovil
+5363,Guy N. Smith
+5364,Adrian Cole
+5365,D.F. Lewis
+5366,David Sutton
+5367,Nick Cave
+5368,Jeff Brown
+5369,Scott Nash
+5370,Macky Pamintuan
+5371,Donald Crews
+5372,Kate Clifford Larson
+5373,Jennifer Haigh
+5374,Garth Risk Hallberg
+5375,Eric Jerome Dickey
+5376,Georgia Byng
+5377,Tom Brokaw
+5378,Lynn Flewelling
+5379,Jacqueline Davies
+5380,John Searles
+5381,Robert Venditti
+5382,José Villarrubia
+5383,Attila Futaki
+5384,Clint Hill
+5385,Lisa McCubbin
+5386,W.P. Kinsella
+5387,Charles Martin
+5388,Peter Jenkins
+5389,Michael Patrick MacDonald
+5390,William March
+5391,Elaine Showalter
+5392,Kim Karr
+5393,Ira Wagler
+5394,Toni Aleo
+5395,J.  Daniels
+5396,Steve Sheinkin
+5397,Suketu Mehta
+5398,Bob Grant
+5399,Carolly Erickson
+5400,Brian Kilmeade
+5401,Don Yaeger
+5402,Christine Zolendz
+5403,Bjarne Hansen
+5404,Federico García Lorca
+5405,Antonio Sobejano-Moran
+5406,Paola Bianco
+5407,Lettie B. Cowman
+5408,James Reimann
+5409,Joshua Lewis
+5410,Chris Heimerdinger
+5411,Jenna Jameson
+5412,Jacquelyn Frank
+5413,Katie MacAlister
+5414,Mary Hoffman
+5415,Caroline Binch
+5416,Nancy Tillman
+5417,Rachel Bertsche
+5418,Jon Foster
+5419,François Lelord
+5420,Lorenza García
+5421,Indu Sundaresan
+5422,Erica Stevens
+5423,Hanif Kureishi
+5424,Sarah Crossan
+5425,Alex Rosenberg
+5426,Michael J. Sandel
+5427,Leila Meacham
+5428,Mordicai Gerstein
+5429,Jacqueline Sheehan
+5430,Bob Gale
+5431,Devin Grayson
+5432,Dale Eaglesham
+5433,Jeffrey D. Sachs
+5434,Bono
+5435,Esi Edugyan
+5436,Katrina Kittle
+5437,Robin Benway
+5438,Victoria Jamieson
+5439,Randall Wallace
+5440,Jim Fern
+5441,André Aciman
+5442,Anne Michaels
+5443,Richard Stearns
+5444,Gary Ezzo
+5445,نور عبدالمجيد
+5446,Steve Coll
+5447,E.C. Diskin
+5448,Phyllis T. Smith
+5449,Tad Carpenter
+5450,Don Richardson
+5451,Jed Rubenfeld
+5452,Alfred Gough
+5453,Miles Millar
+5454,Dave McCaig
+5455,Gerry Alanguilan
+5456,Leinil Francis Yu
+5457,Martha Weston
+5458,Caroline Mustill
+5459,Clifford Harper
+5460,H.P. Mallory
+5461,Geneen Roth
+5462,William M. Hutchins
+5463,Olive E. Kenny
+5464,Andrew  Peterson
+5465,Frank Bettger
+5466,Billy Crystal
+5467,Jackie Collins
+5468,Erma Bombeck
+5469,Cheryl McIntyre
+5470,Bill Hybels
+5471,Lavonne Neff
+5472,Teju Cole
+5473,Janice  Thompson
+5474,Al Mayton
+5475,Ian McGuire
+5476,Judith Affleck
+5477,Philip de May
+5478,Patricia E. Easterling
+5479,John     Harrison
+5480,David Baggett
+5481,Shawn E. Klein
+5482,Henry Marsh
+5483,Katharine Hepburn
+5484,Neil A. Fiore
+5485,Joel C. Rosenberg
+5486,Alice  Miller
+5487,Ruth Ward
+5488,Dale Wasserman
+5489,Austin Grossman
+5490,Graham Swift
+5491,Annette Lavers
+5492,Malcolm Heath
+5493,Melanie Gideon
+5494,Colleen Oakley
+5495,Margot Livesey
+5496,Mary J. Gregor
+5497,Christine M. Korsgaard
+5498,Donna Russo Morin
+5499,Erlend Loe
+5500,Tor Ketil Solberg
+5501,Meca Tanaka
+5502,田中メカ
+5503,Andy Andrews
+5504,John Lanchester
+5505,Shana Norris
+5506,Linda Fairstein
+5507,Jay Winik
+5508,Julie Buxbaum
+5509,HaveYouSeenThisGirL
+5510,Jan Irene Villar
+5511,Debora Geary
+5512,Elle Casey
+5513,Si Robertson
+5514,Kady Cross
+5515,Daniel Glattauer
+5516,James Lincoln Collier
+5517,Christopher Collier
+5518,Tom Holland
+5519,Molly Harper
+5520,Eloisa James
+5521,Derf Backderf
+5522,Cindy C. Bennett
+5523,Dick King-Smith
+5524,Maggie Kneen
+5525,Jack McCallum
+5526,David Maxfield
+5527,Joel Fuhrman
+5528,Susan S. Adler
+5529,Renée Graef
+5530,Nancy Niles
+5531,Sebastian Barry
+5532,Greg Rucka
+5533,Stephanie Bond
+5534,Chelsea Fine
+5535,Alex Marwood
+5536,John Brunner
+5537,Gwen Cooper
+5538,Bette Greene
+5539,Gardner R. Dozois
+5540,Matthew Hughes
+5541,Michael Swanwick
+5542,David  Ball
+5543,Bradley Denton
+5544,Paul Cornell
+5545,Steven Saylor
+5546,Walter Jon Williams
+5547,Phyllis Eisenstein
+5548,Lisa Tuttle
+5549,Jodi Daynard
+5550,Cora Reilly
+5551,Mason Currey
+5552,Kevin Malarkey
+5553,Alex Malarkey
+5554,Sarra Manning
+5555,Juan Gabriel Vásquez
+5556,Ruth Cardello
+5557,Terry Bisson
+5558,Michael A. Stackpole
+5559,Neil Postman
+5560,Andrew Postman
+5561,Lynley Dodd
+5562,Pattie Boyd
+5563,Penny Junor
+5564,Ann Hood
+5565,Roderick Gordon
+5566,Brian  Williams
+5567,Bob Spitz
+5568,Greg Pak
+5569,Aaron Lopresti
+5570,Carlo Pagulayan
+5571,Juan Santacruz
+5572,Takeshi Miyazawa
+5573,David Starkey
+5574,Dean Hughes
+5575,Donna Leon
+5576,Norman Page
+5577,Virginia M. Axline
+5578,Steve Lieber
+5579,Jesse Hamm
+5580,Annie Wu
+5581,Barbara Ann Brennan
+5582,Jos. A. Smith
+5583,Bohumil Hrabal
+5584,Mark Bagley
+5585,M. Pierce
+5586,Hugh Fraser
+5587,Chris Crutcher
+5588,R.D. Blackmore
+5589,Michelle Allen
+5590,Robin Bailey
+5591,Stacy King
+5592,SunNeko Lee
+5593,Crystal S. Chan
+5594,S.A.R.K.
+5595,Alex   Sanchez
+5596,Laura A. Wideburg
+5597,Melissa Senate
+5598,Audrey Geisel
+5599,عمر طاهر
+5600,Jonathan L. Howard
+5601,Ryū Murakami
+5602,Ralph McCarthy
+5603,Jason  Matthews
+5604,Ben Macintyre
+5605,Dick Winters
+5606,Cole C. Kingseed
+5607,Jennifer Rush
+5608,M.C. Beaton
+5609,Richard Siken
+5610,David McKee
+5611,Yotam Ottolenghi
+5612,Richard   Phillips
+5613,E.L. Montes
+5614,Morton Rhue
+5615,Todd Strasser
+5616,Helen Hooven Santmyer
+5617,L.J. Shen
+5618,François Rabelais
+5619,M.A. Screech
+5620,Glen Duncan
+5621,Hikaru Suruga
+5622,Gan Sunaaku
+5623,Thomas Frank
+5624,عمرو سلامة
+5625,Ruth Krauss
+5626,Josh Hamilton
+5627,Kevin Hawkes
+5628,Guy Debord
+5629,Donald Nicholson-Smith
+5630,Gennifer Albin
+5631,Robert Leckie
+5632,Angie Thomas
+5633,مصطفى إبراهيم
+5634,S.H. Kolee
+5635,Marshall McLuhan
+5636,Quentin Fiore
+5637,Jerome Agel
+5638,Kentaro Miura
+5639,Jason DeAngelis
+5640,Cynthia Bond
+5641,Thomas Merton
+5642,Robert Giroux
+5643,William H. Shannon
+5644,Mélanie Watt
+5645,Paul Neilan
+5646,Lawrence Kasdan
+5647,Michael Arndt
+5648,Curt Swan
+5649,Kurt Schaffenberger
+5650,Nevada Barr
+5651,Shelly Laurenston
+5652,Scott Anderson
+5653,Peter Norberg
+5654,Cynthia J. McGean
+5655,Robert Andrew Parker
+5656,Alex Berenson
+5657,Jacqueline Briggs Martin
+5658,Mary Azarian
+5659,Jenny O'Connell
+5660,G.A. Aiken
+5661,Leisa Rayven
+5662,Elizabeth Bishop
+5663,Thomas Wolfe
+5664,William McDonough
+5665,Michael Braungart
+5666,Marc Weissbluth
+5667,Keith Akin
+5668,Monty Roberts
+5669,Lawrence Scanlan
+5670,Michael Baigent
+5671,Richard Leigh
+5672,Henry Lincoln
+5673,محمدصادق رئیسی
+5674,Nils Johnson-Shelton
+5675,Peter Telep
+5676,Kate Hamer
+5677,Marcia Clark
+5678,Eldridge Cleaver
+5679,Edwin M. Curley
+5680,Stuart Hampshire
+5681,Edwin Curley
+5682,Jessi Klein
+5683,Andre Norton
+5684,Jane Shemilt
+5685,Darwyn Cooke
+5686,Megan McDonald
+5687,Christian Rudder
+5688,Sarah Lotz
+5689,Donald J. Trump
+5690,Tony Schwartz
+5691,Alex Lake
+5692,Arianna Huffington
+5693,Julie Hockley
+5694,Mark Walden
+5695,تامر إبراهيم
+5696,Jana Oliver
+5697,James Agee
+5698,Andrea Kettenmann
+5699,Gwen Hayes
+5700,Kiyo Fujiwara
+5701,Michael D. Watkins
+5702,Jean Lee Latham
+5703,AnnaLisa Grant
+5704,Margaret Edson
+5705,The Harvard Lampoon
+5706,Stephen Davis
+5707,Käthe Mazur
+5708,Adolfo Bioy Casares
+5709,Suzanne Jill Levine
+5710,Ruth L.C. Simms
+5711,Norah Borges de Torre
+5712,Leslie Jamison
+5713,Courtney Milan
+5714,Henry Hazlitt
+5715,Julia Claiborne Johnson
+5716,Cathy Hopkins
+5717,Roger Lea MacBride
+5718,David Gilleece
+5719,Héctor Tobar
+5720,Francis A. Schaeffer
+5721,Robert Coles
+5722,George Ford
+5723,Patricia Harman
+5724,Patty Lovell
+5725,David Catrow
+5726,Nick Flynn
+5727,Richard Llewellyn
+5728,Carol Lynch Williams
+5729,Jim Loehr
+5730,Edward Gibbon
+5731,Daniel J. Boorstin
+5732,Gian Battista Piranesi
+5733,Hans-Friedrich Mueller
+5734,Donald Hall
+5735,Jeff Lemire
+5736,Carlos M. Mangual
+5737,Rafael Sabatini
+5738,Adi Granov
+5739,Les Edwards
+5740,D.J. Molles
+5741,Richard S. Kennedy
+5742,Mathias Malzieu
+5743,Laura  McBride
+5744,Amanda Berry
+5745,Gina DeJesus
+5746,Mary Jordan
+5747,Kevin Sullivan
+5748,Elisabeth Egan
+5749,Lucy Sykes
+5750,Jo Piazza
+5751,Deanna Raybourn
+5752,Loek Koopmans
+5753,Charles Perrault
+5754,Liesl Shurtliff
+5755,Jeremy York
+5756,Tatiana Sokolov
+5757,Elyn R. Saks
+5758,Natasha Friend
+5759,Richard Henry Dana Jr.
+5760,Amy Brown
+5761,Charles  de Lint
+5762,Martin Waddell
+5763,Patrick Benson
+5764,Angela Flournoy
+5765,Ted Andrews
+5766,Winston Allen
+5767,Margaret K. Andrews
+5768,Stephanie Kallos
+5769,Babe Walker
+5770,Mo Hayder
+5771,Mark    Adams
+5772,Andrew Adamson
+5773,Jean Anouilh
+5774,Barbara Taylor Sissel
+5775,Judith Kerr
+5776,Suki Kim
+5777,Joan Aiken
+5778,Pat Marriott
+5779,Nick Bruel
+5780,Joyce Johnson
+5781,سهراب سپهری
+5782,Eva Ibbotson
+5783,Harry Harrison
+5784,W.G. Sebald
+5785,Laura  Barnett
+5786,Johanna Edwards
+5787,Lauren Morrill
+5788,Charlie Lovett
+5789,Aleksandr Griboyedov
+5790,Александр Сергеевич Грибоедов
+5791,Howard Dully
+5792,Charles Fleming
+5793,Karen Harper
+5794,José Emilio Pacheco
+5795,Emery Lord
+5796,Ilsa Madden-Mills
+5797,Alice LaPlante
+5798,Angela Duckworth
+5799,Dan Abnett
+5800,Max Frisch
+5801,Alex Gino
+5802,Ellen Levine
+5803,Kadir Nelson
+5804,Jana Deleon
+5805,Barthe DeClements
+5806,Lawrence Ferlinghetti
+5807,Christopher Buckley
+5808,Nicci French
+5809,Shauna Niequist
+5810,Tedd Arnold
+5811,Sally Fallon Morell
+5812,Abigail Haas
+5813,Abby McDonald
+5814,Malvina G. Vogel
+5815,Adam M. Grant
+5816,Maria Dahvana Headley
+5817,Grady Hendrix
+5818,Michael Rogalski
+5819,Alexandra Horowitz
+5820,Hugh Ambrose
+5821,Terry Ryan
+5822,Inga Muscio
+5823,Betty Dodson
+5824,Maria Augusta von Trapp
+5825,Giulia Enders
+5826,Jill Enders
+5827,John M. Gottman
+5828,Nan Silver
+5829,Yukio Mishima
+5830,John Nathan
+5831,Deeanne Gist
+5832,Peter Matthiessen
+5833,Steve Pieczenik
+5834,Terri Blackstock
+5835,John Rawls
+5836,Oscar Hijuelos
+5837,Ben Okri
+5838,Miles  Cameron
+5839,Ian Mortimer
+5840,Peggy Orenstein
+5841,John Keegan

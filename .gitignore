@@ -1,0 +1,12 @@
+node_modules/
+build/
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.db
+backend/instance/
+frontend/src/source_csv/
+.DS_Store
